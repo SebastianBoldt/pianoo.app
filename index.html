@@ -1,425 +1,594 @@
 <!DOCTYPE html>
-<html lang="de" class="scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="apple-itunes-app" content="app-id=6476414349">
+    <title>Pianoo - Your digital Chord, Scale & Progression Library</title>
+    <meta name="description" content="Pianoo is a chord, scale and progression library for iPhone, iPad and Mac. 177 chord types, 110 scales and 55 progressions in every key, played on a real piano sound.">
+    <meta name="theme-color" content="#FFFFFF">
     <link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
     <link rel="shortcut icon" href="favicon/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
     <link rel="manifest" href="favicon/site.webmanifest" />
-    <title>Pianoo - Your digital Chord,Scale & Progression Library</title>
-    
-    <!-- Google Fonts: Outfit (Headings) & Inter (Body) -->
+
+    <!-- Theme: light by default, dark only if chosen before. Runs first to avoid a flash. -->
+    <script>
+        try {
+            if (localStorage.getItem('pianoo-theme') === 'dark') document.documentElement.classList.add('dark');
+        } catch (e) {}
+    </script>
+
+    <!-- Google Fonts: IBM Plex Sans (text) & IBM Plex Mono (labels, values) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Phosphor Icons -->
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <!-- Custom Config for Tailwind Colors/Fonts -->
+    <!-- Phosphor Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/fill/style.css">
+
+    <!-- Tailwind CSS. Colours point at the CSS variables below, so light and dark share one markup. -->
+    <script src="https://cdn.tailwindcss.com"></script>
     <script>
+        const token = name => `rgb(var(--${name}) / <alpha-value>)`;
         tailwind.config = {
+            darkMode: 'class',
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        display: ['Outfit', 'sans-serif'],
+                        sans: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
+                        mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
                     },
                     colors: {
-                        brand: {
-                            50:  '#f5f4ff',
-                            100: '#e6e4ff',
-                            400: '#837ff0',
-                            500: '#5753D5', // Primary
-                            600: '#4b46b8',
-                            900: '#2e2b73',
-                          },
-                          neutral: {
-                            100: '#f5f5f7',
-                            200: '#e3e3ea',
-                            800: '#2a2a35',
-                            900: '#1b1b24',
-                          }
+                        ink: token('ink'),       // page
+                        panel: token('panel'),   // raised surfaces
+                        strong: token('strong'), // headings
+                        text: token('text'),
+                        muted: token('muted'),
+                        dim: token('dim'),
+                        brand: token('brand'),   // Pianoo indigo: buttons, links, lit keys
+                        violet: token('violet'), // second colour of the Pianoo gradient
+                        line: 'var(--line)',
                     },
                     aspectRatio: {
-                        '4/3': '4 / 3',
+                        '6/5': '6 / 5',
                     },
-                    animation: {
-                        'float': 'float 6s ease-in-out infinite',
-                        'float-delayed': 'float 6s ease-in-out 3s infinite',
-                    },
-                    keyframes: {
-                        float: {
-                            '0%, 100%': { transform: 'translateY(0)' },
-                            '50%': { transform: 'translateY(-20px)' },
-                        }
-                    }
-                }
-            }
-        }
+                },
+            },
+        };
     </script>
 
     <style>
-        /* Custom Utilities */
-        .glass {
-            background: rgba(255, 255, 255, 0.8);
-            backdrop-filter: blur(12px);
-            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        /* Light is the default. Values are RGB triplets so Tailwind can add opacity.
+           Brand colours are Pianoo's own: #5753D5 and #AE52DE. */
+        :root {
+            --ink: 255 255 255;
+            --panel: 246 246 250;
+            --strong: 27 27 36;
+            --text: 42 42 53;
+            --muted: 92 92 108;
+            --dim: 112 112 128;
+            --brand: 87 83 213;
+            --violet: 174 82 222;
+            --line: rgba(27, 27, 36, 0.12);
+            --line-strong: rgba(27, 27, 36, 0.24);
+            --staff: rgba(27, 27, 36, 0.07);
+            --key-white: 255 255 255;
+            --key-black: 42 42 53;
+            --shot-shadow: rgba(27, 27, 36, 0.35);
         }
-        
-        .text-gradient {
-            background: linear-gradient(to right, #5753D5, #AE52DE);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+        html.dark {
+            --ink: 12 12 16;
+            --panel: 20 20 27;
+            --strong: 255 255 255;
+            --text: 232 232 238;
+            --muted: 146 146 160;
+            --dim: 112 112 126;
+            --brand: 131 127 240;    /* lighter indigo for contrast on dark */
+            --violet: 190 116 232;
+            --line: rgba(255, 255, 255, 0.09);
+            --line-strong: rgba(255, 255, 255, 0.18);
+            --staff: rgba(255, 255, 255, 0.06);
+            --key-white: 34 34 44;
+            --key-black: 8 8 11;
+            --shot-shadow: rgba(0, 0, 0, 0.8);
         }
 
-        /* Hide scrollbar for clean horizontal scroll if needed */
-        .no-scrollbar::-webkit-scrollbar {
+        body {
+            font-feature-settings: "ss01", "tnum";
+        }
+
+        /* Mono label: section names, table heads, figure captions */
+        .lbl {
+            font-family: "IBM Plex Mono", ui-monospace, monospace;
+            font-size: 0.6875rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: rgb(var(--dim));
+        }
+
+        /* Staff paper behind the hero: groups of five lines, fading out towards the bottom */
+        .staff-paper {
+            background-color: var(--staff);
+            -webkit-mask-image:
+                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='96'%3E%3Cg fill='%23000'%3E%3Crect y='16' width='8' height='1'/%3E%3Crect y='26' width='8' height='1'/%3E%3Crect y='36' width='8' height='1'/%3E%3Crect y='46' width='8' height='1'/%3E%3Crect y='56' width='8' height='1'/%3E%3C/g%3E%3C/svg%3E"),
+                linear-gradient(to bottom, black 0%, black 55%, transparent 100%);
+            -webkit-mask-composite: source-in;
+            mask-image:
+                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='96'%3E%3Cg fill='%23000'%3E%3Crect y='16' width='8' height='1'/%3E%3Crect y='26' width='8' height='1'/%3E%3Crect y='36' width='8' height='1'/%3E%3Crect y='46' width='8' height='1'/%3E%3Crect y='56' width='8' height='1'/%3E%3C/g%3E%3C/svg%3E"),
+                linear-gradient(to bottom, black 0%, black 55%, transparent 100%);
+            mask-composite: intersect;
+        }
+
+        /* Keyboard ruler under the hero: two octaves, the chord's keys lit. One coordinate system
+           (x = white keys), so it stretches to every width. */
+        .keys {
+            display: block;
+            width: 100%;
+            height: 44px;
+        }
+        .keys .w { fill: rgb(var(--key-white)); stroke: var(--line-strong); }
+        .keys .b { fill: rgb(var(--key-black)); }
+        .keys .on { fill: url(#keyLit); }
+        .keys rect { vector-effect: non-scaling-stroke; stroke-width: 1; }
+        .key-labels {
+            position: relative;
+            height: 1rem;
+        }
+        .key-labels span {
+            position: absolute;
+            top: 0;
+            transform: translateX(-50%);
+        }
+
+        /* Nav gets a surface once the page scrolls */
+        .nav-solid {
+            background: rgb(var(--ink) / 0.9);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            border-radius: 6px;
+            background: rgb(var(--brand));
+            color: #fff;
+            font-weight: 500;
+            transition: filter 0.15s ease;
+        }
+        .btn:hover {
+            filter: brightness(1.12);
+        }
+        .btn:focus-visible,
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid rgb(var(--brand));
+            outline-offset: 3px;
+        }
+        .icon-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            border: 1px solid var(--line-strong);
+            border-radius: 6px;
+            color: rgb(var(--muted));
+        }
+        .icon-btn:hover {
+            color: rgb(var(--strong));
+        }
+        /* the icon shows the mode you switch to */
+        html.dark .icon-moon,
+        html:not(.dark) .icon-sun {
             display: none;
         }
 
-        /* Fade In Animation Classes */
+        /* Screenshots: thin frame, hairline, soft drop shadow. They stay light in both themes, like the app's store images. */
+        .shot-frame {
+            overflow: hidden;
+            border-radius: 8px;
+            border: 1px solid var(--line);
+            background: #f2f2f7;
+        }
+        .shot-frame > img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .hero-shot {
+            filter: drop-shadow(0 28px 40px var(--shot-shadow));
+        }
+
+        /* Sections fade in once */
         .reveal {
             opacity: 0;
-            transform: translateY(30px);
-            transition: all 0.8s ease-out;
+            transform: translateY(12px);
+            transition: opacity 0.5s ease-out, transform 0.5s ease-out;
         }
         .reveal.active {
             opacity: 1;
-            transform: translateY(0);
+            transform: none;
         }
-
-        /* Feature Image Placeholder */
-        .feature-image-placeholder {
-            background-color: #f3f4f6; /* gray-100 */
-            border: 2px dashed #d1d5db; /* gray-300 */
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #9ca3af; /* gray-400 */
-            font-weight: 500;
-            border-radius: 1rem;
+        @media (prefers-reduced-motion: reduce) {
+            .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
         }
     </style>
 </head>
-<body class="bg-white text-neutral-800 font-sans selection:bg-brand-500 selection:text-white overflow-x-hidden">
+<body class="bg-ink text-text font-sans antialiased selection:bg-brand selection:text-white overflow-x-hidden">
 
+<main>
     <!-- Navigation -->
-    <nav class="fixed w-full z-50 top-0 transition-all duration-300" id="navbar">
-        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <!-- Logo -->
-            <a href="#" class="text-2xl font-display font-bold text-neutral-900 flex items-center gap-2">
-                <!-- Icon mimicking a piano key or music note style -->
-                <img src="AppIcon.png" 
-                     alt="Pianoo App Icon" 
-                     class="w-8 h-8 rounded-lg shadow-lg shadow-brand-500/20 object-cover"
-                     onerror="this.onerror=null;this.src='https://placehold.co/32x32/cccccc/333333?text=Logo'">
-                Pianoo
+    <nav class="fixed w-full z-50 top-0 transition-colors duration-200" id="navbar">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex justify-between items-center gap-4">
+            <a href="#" class="text-lg font-semibold tracking-tight text-strong flex items-center gap-2.5">
+                <img src="AppIcon.png" alt="Pianoo" class="w-7 h-7 rounded-md object-cover">
+                <span>Pianoo</span>
             </a>
 
-            <!-- Desktop Menu -->
-            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-neutral-600">
-                <a href="#features" class="hover:text-brand-500 transition-colors">Features</a>
-                <a href="https://apps.apple.com/us/app/pianoo-chords-scales/id6476414349" target="_blank" class="bg-brand-500 text-white px-5 py-2 rounded-full font-bold hover:bg-brand-600 transition-all transform hover:scale-105 shadow-lg shadow-brand-500/20">
-                    Download
-                </a>
-            </div>
+            <div class="flex items-center gap-3 lg:gap-6">
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center gap-7 text-sm text-muted">
+                    <a href="#features" class="hover:text-strong transition-colors">Features</a>
+                    <a href="#collections" class="hover:text-strong transition-colors">Collections</a>
+                    <a href="#design" class="hover:text-strong transition-colors">Design</a>
+                    <a href="#who" class="hover:text-strong transition-colors">Who it is for</a>
+                </div>
 
-            <!-- Mobile Menu Button -->
-            <button class="md:hidden text-2xl text-neutral-900" onclick="toggleMenu()">
-                <i class="ph ph-list"></i>
-            </button>
+                <!-- Theme -->
+                <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch between light and dark mode">
+                    <i class="ph ph-moon icon-moon"></i><i class="ph ph-sun icon-sun"></i>
+                </button>
+
+                <a href="https://apps.apple.com/us/app/pianoo-chords-scales/id6476414349" target="_blank" rel="noopener" class="btn px-4 py-2 text-sm hidden sm:inline-flex">Download</a>
+
+                <!-- Mobile Menu Button -->
+                <button class="lg:hidden text-2xl text-strong" onclick="toggleMenu()" aria-label="Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
         </div>
 
         <!-- Mobile Menu Dropdown -->
-        <div id="mobile-menu" class="hidden md:hidden absolute w-full bg-white border-b border-neutral-100 p-6 flex-col gap-4 shadow-xl">
-            <a href="#features" class="block text-lg py-2 hover:text-brand-500" onclick="toggleMenu()">Features</a>
-            <a href="https://apps.apple.com/us/app/pianoo-chords-scales/id6476414349" class="w-full bg-brand-500 text-white py-3 rounded-xl font-bold mt-2 text-center shadow-lg shadow-brand-500/20">
-                <i class="ph ph-download-simple font-bold"></i>
-                Download on the Appstore
+        <div id="mobile-menu" class="hidden lg:hidden absolute w-full bg-panel border-b border-line p-6 flex-col gap-1">
+            <a href="#features" class="block py-2 text-text" onclick="toggleMenu()">Features</a>
+            <a href="#collections" class="block py-2 text-text" onclick="toggleMenu()">Collections</a>
+            <a href="#design" class="block py-2 text-text" onclick="toggleMenu()">Design</a>
+            <a href="#who" class="block py-2 text-text" onclick="toggleMenu()">Who it is for</a>
+            <a href="https://apps.apple.com/us/app/pianoo-chords-scales/id6476414349" class="btn w-full py-3 mt-3" onclick="toggleMenu()">
+                <i class="ph ph-apple-logo text-lg"></i> Download on the App Store
             </a>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden">
-        <!-- Background Glows -->
-        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full z-0 pointer-events-none">
-            <div class="absolute top-[-10%] right-[-20%] w-[50rem] h-[50rem] bg-brand-100/60 rounded-full blur-[100px] animate-float-delayed"></div>
-            <div class="absolute bottom-[-10%] left-[-20%] w-[40rem] h-[40rem] bg-purple-100/40 rounded-full blur-[100px] animate-float"></div>
-        </div>
+    <!-- Hero -->
+    <header class="relative pt-28 lg:pt-36 overflow-hidden border-b border-line">
+        <div class="absolute inset-0 staff-paper pointer-events-none" aria-hidden="true"></div>
 
-        <div class="max-w-7xl mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
-            <!-- Text Content -->
-            <div class="text-center lg:text-left reveal">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 border border-brand-100 text-xs font-semibold text-brand-600 mb-6 uppercase tracking-wider">
-                    <span class="relative flex h-2 w-2">
-                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-500 opacity-75"></span>
-                      <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-500"></span>
-                    </span>
-                    Now available for iPhone, iPad & Mac
-                </div>
-                <h1 class="text-5xl lg:text-7xl font-display font-bold text-neutral-900 leading-[1.1] mb-6">
-                    Chords. Scales. Progressions. <br />
-                    <span class="text-gradient">Instantly at your fingertips.</span>
-                </h1>
-                <p class="text-lg text-neutral-600 mb-8 max-w-lg mx-auto lg:mx-0 leading-relaxed">
-                    Explore an endless Library of chords, scales, and progressions. 
-                    Your ultimate companion for songwriters, pianists, and producers.
+        <div class="max-w-6xl mx-auto px-6 relative grid lg:grid-cols-12 gap-12 items-center pb-16 lg:pb-20">
+            <div class="lg:col-span-6 reveal">
+                <p class="font-mono text-xs uppercase tracking-[0.18em] text-muted mb-6 flex items-center gap-3">
+                    <span class="inline-block w-2 h-2 rounded-full bg-brand shrink-0"></span>
+                    <span>Chord library · Now on iPhone, iPad and Mac</span>
                 </p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                    <a href="https://apps.apple.com/us/app/pianoo-chords-scales/id6476414349" target="_blank" class="px-8 py-4 bg-neutral-900 hover:bg-neutral-800 text-white rounded-2xl font-bold text-lg transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1 flex items-center justify-center gap-3 group">
-                        <i class="ph ph-download-simple font-bold"></i>
+                <p class="text-brand font-semibold text-lg mb-3">Instantly at your fingertips.</p>
+                <h1 class="text-4xl sm:text-5xl lg:text-[3.5rem] font-semibold tracking-tight text-strong leading-[1.08] mb-6">Chords. Scales. Progressions.</h1>
+                <p class="text-lg text-muted mb-8 max-w-xl leading-relaxed">Explore an endless library of chords, scales and progressions, in every key and played on a real piano sound. Your companion for songwriters, pianists and producers.</p>
+                <div class="flex flex-col sm:flex-row sm:items-center gap-5">
+                    <a href="https://apps.apple.com/us/app/pianoo-chords-scales/id6476414349" target="_blank" rel="noopener" class="btn px-6 py-3.5">
+                        <i class="ph ph-apple-logo text-lg"></i>
                         <span>Download on the App Store</span>
                     </a>
+                    <a href="#features" class="text-sm text-muted hover:text-strong transition-colors">What's inside <span aria-hidden="true">↓</span></a>
                 </div>
-                
-                <div class="mt-8 flex items-center justify-center lg:justify-start gap-6 text-sm text-neutral-500">
-                    <a href="https://sebastianboldt.io" class="text-m font-display font-bold text-neutral-900 flex items-center gap-2">
-                        Developed by Sebastian Boldt 👨🏻‍💻 <span class="text-brand-500"> (Website) </span>
-                    </a>
+                <div class="mt-8 flex items-center gap-6 font-mono text-xs text-dim">
+                    <span class="flex items-center gap-2"><i class="ph ph-device-mobile text-base"></i> iPhone</span>
+                    <span class="flex items-center gap-2"><i class="ph ph-device-tablet text-base"></i> iPad</span>
+                    <span class="flex items-center gap-2"><i class="ph ph-laptop text-base"></i> Mac</span>
                 </div>
-
-                <div class="mt-8 flex items-center justify-center lg:justify-start gap-6 text-sm text-neutral-500">
-                    <div class="flex items-center gap-2">
-                        <i class="ph ph-device-mobile-camera text-lg"></i> iPhone
-                    </div>
-                    <div class="flex items-center gap-2">
-                        <i class="ph ph-device-tablet-camera text-lg"></i> iPad
-                    </div>
-                    <div class="flex items-center gap-2">
-                        <i class="ph ph-laptop text-lg"></i> Mac
-                    </div>
-                </div>
+                <p class="mt-4 text-sm text-dim">
+                    Developed by <a href="https://sebastianboldt.io" class="text-muted hover:text-strong underline underline-offset-4 decoration-line">Sebastian Boldt</a>
+                </p>
             </div>
 
-            <!-- Hero Image from Screenshot -->
-            <div class="relative lg:h-[700px] flex justify-center items-center reveal delay-200">
-                <div class="relative w-full h-full flex justify-center">
-                    <img src="pianoo-hero.png" alt="Pianoo App Screenshot auf iPhone" class="object-contain max-h-full drop-shadow-2xl transform rotate-[-2deg] hover:rotate-0 transition-transform duration-700">
+            <div class="lg:col-span-6 reveal">
+                <img src="pianoo-hero.png" alt="Pianoo on iPhone: chord library, chord progressions and the C minor scale" class="hero-shot w-full max-w-[540px] mx-auto" width="1478" height="1343">
+            </div>
+        </div>
+
+        <!-- Readout: what the library holds -->
+        <div class="relative border-t border-line bg-ink/80">
+            <div class="max-w-6xl mx-auto px-6 py-5 grid grid-cols-3 md:grid-cols-4 gap-y-4 gap-x-6 md:gap-x-8 items-end">
+                <div class="col-span-3 md:col-span-1">
+                    <div class="lbl">Library</div>
+                    <div class="text-sm text-muted">In all 12 keys</div>
                 </div>
+                <div>
+                    <div class="lbl">Chord types</div>
+                    <div class="font-mono text-2xl text-strong">177</div>
+                </div>
+                <div>
+                    <div class="lbl">Scales</div>
+                    <div class="font-mono text-2xl text-strong">110</div>
+                </div>
+                <div>
+                    <div class="lbl">Progressions</div>
+                    <div class="font-mono text-2xl text-brand">55</div>
+                </div>
+            </div>
+            <!-- Two octaves from C, Cmaj9 lit: C E G B D -->
+            <div class="max-w-6xl mx-auto px-6 pb-4" aria-hidden="true">
+                <svg class="keys" id="keys" viewBox="0 0 14 10" preserveAspectRatio="none"></svg>
+                <div class="key-labels font-mono text-[10px] text-dim mt-1.5" id="key-labels"></div>
             </div>
         </div>
     </header>
 
-    <!-- Trusted By / Categories -->
-    <div class="border-y border-neutral-100 bg-neutral-50/50 py-10">
-        <div class="max-w-7xl mx-auto px-6 text-center">
-            <p class="text-sm font-semibold text-neutral-500 uppercase tracking-widest mb-8">Made for musicians at every level
-</p>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-                <div class="flex flex-col items-center gap-3 group">
-                    <div class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center text-brand-600 text-xl group-hover:bg-brand-500 group-hover:text-white transition-colors"><i class="ph ph-microphone-stage"></i></div>
-                    <span class="text-neutral-700 font-medium">Songwriters</span>
-                </div>
-                 <div class="flex flex-col items-center gap-3 group">
-                    <div class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center text-brand-600 text-xl group-hover:bg-brand-500 group-hover:text-white transition-colors"><i class="ph ph-piano-keys"></i></div>
-                    <span class="text-neutral-700 font-medium">Pianists</span>
-                </div>
-                 <div class="flex flex-col items-center gap-3 group">
-                    <div class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center text-brand-600 text-xl group-hover:bg-brand-500 group-hover:text-white transition-colors"><i class="ph ph-faders"></i></div>
-                    <span class="text-neutral-700 font-medium">Producer</span>
-                </div>
-                 <div class="flex flex-col items-center gap-3 group">
-                    <div class="w-12 h-12 rounded-full bg-brand-100 flex items-center justify-center text-brand-600 text-xl group-hover:bg-brand-500 group-hover:text-white transition-colors"><i class="ph ph-student"></i></div>
-                    <span class="text-neutral-700 font-medium">Students</span>
-                </div>
+    <!-- 01 Features -->
+    <section id="features" class="py-20 lg:py-28 border-b border-line scroll-mt-16">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex items-center gap-4 mb-12 reveal">
+                <span class="font-mono text-xs text-brand">01</span>
+                <span class="font-mono text-xs uppercase tracking-[0.18em] text-muted">Features</span>
+                <span class="h-px flex-1 bg-line"></span>
             </div>
-        </div>
-    </div>
-
-    <!-- Feature Grid Section with 4:3 Image Placeholders -->
-    <section id="features" class="py-24 relative">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
-                <h2 class="text-3xl md:text-5xl font-display font-bold text-neutral-900 mb-4">Everything in One Place.</h2>
-                <p class="text-neutral-600 text-lg">No more messy tables. Pianoo brings all your musical tools together in one elegant app.</p>
+            <div class="max-w-2xl mb-12 reveal">
+                <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-strong mb-5">Everything in one place.</h2>
+                <p class="text-muted text-lg leading-relaxed">No more messy tables. Pianoo brings all your musical tools together in one app: pick a key, and every chord, scale and progression follows.</p>
             </div>
 
-            <div class="grid md:grid-cols-3 gap-8">
-                <!-- Feature 1: Chord Library -->
-                <div class="group relative bg-white border border-neutral-200 hover:border-brand-500/30 rounded-3xl p-6 transition-all hover:shadow-xl hover:shadow-brand-500/5 reveal delay-100 flex flex-col">
-                    <div class="w-12 h-12 bg-brand-100 rounded-2xl flex items-center justify-center text-brand-600 text-2xl mb-6">
-                        <i class="ph ph-music-notes"></i>
+            <div class="grid md:grid-cols-3 auto-rows-fr gap-px bg-line border border-line rounded-lg overflow-hidden">
+                <!-- Chords -->
+                <div class="p-6 flex flex-col bg-ink reveal">
+                    <div class="lbl mb-4">A · Chords</div>
+                    <div class="flex items-baseline justify-between gap-4 mb-2">
+                        <h3 class="text-lg font-semibold text-strong">Chord library</h3>
+                        <span class="font-mono text-sm text-brand">177</span>
                     </div>
-                    <h3 class="text-xl font-bold text-neutral-900 mb-2">Chord Library</h3>
-                    <div class="text-brand-600 font-bold text-sm mb-3">177 Chord Types</div>
-                    <p class="text-neutral-600 text-sm leading-relaxed mb-6 flex-grow">
-                        From simple major and minor chords to complex extended voicings. Always in the key you need.
-                    </p>
-                    <!-- 4:3 Image container - HIER URL EINFÜGEN -->
-                    <div class="aspect-4/3 overflow-hidden rounded-xl shadow-lg border border-neutral-200 reveal delay-200">
-                        <img src="ChordFeature.png" 
-                             alt="Screenshot of the chord library" 
-                             class="w-full h-full object-cover"
-                             onerror="this.onerror=null;this.src='https://placehold.co/400x300/f3f4f6/9ca3af?text=Chord+Screenshot+missing'">
+                    <p class="text-muted text-sm leading-relaxed mb-6 flex-grow">From simple major and minor chords to complex extended voicings, with every inversion. Always in the key you need.</p>
+                    <div class="shot-frame aspect-6/5">
+                        <img src="ChordFeature.png" alt="Chord cards in Pianoo with the chord's keys lit on a piano keyboard" loading="lazy">
                     </div>
                 </div>
 
-                <!-- Feature 2: Scale Library -->
-                <div class="group relative bg-white border border-neutral-200 hover:border-brand-500/30 rounded-3xl p-6 transition-all hover:shadow-xl hover:shadow-brand-500/5 reveal delay-200 flex flex-col">
-                    <div class="w-12 h-12 bg-brand-100 rounded-2xl flex items-center justify-center text-brand-600 text-2xl mb-6">
-                        <i class="ph ph-steps"></i>
+                <!-- Scales -->
+                <div class="p-6 flex flex-col bg-ink reveal">
+                    <div class="lbl mb-4">B · Scales</div>
+                    <div class="flex items-baseline justify-between gap-4 mb-2">
+                        <h3 class="text-lg font-semibold text-strong">Scale library</h3>
+                        <span class="font-mono text-sm text-brand">110</span>
                     </div>
-                    <h3 class="text-xl font-bold text-neutral-900 mb-2">Scale Library</h3>
-                    <div class="text-brand-600 font-bold text-sm mb-3">110 Scales</div>
-                    <p class="text-neutral-600 text-sm leading-relaxed mb-6 flex-grow">
-                        Practice improvisation or sketch new ideas with a huge collection of scales for every style and key.
-                    </p>
-                    <div class="aspect-4/3 overflow-hidden rounded-xl shadow-lg border border-neutral-200 reveal delay-200">
-                        <img src="KeysFeatures.png" 
-                             alt="Screenshot of the scale library" 
-                             class="w-full h-full object-cover"
-                             onerror="this.onerror=null;this.src='https://placehold.co/400x300/f3f4f6/9ca3af?text=Scale+Screenshot+missing'">
+                    <p class="text-muted text-sm leading-relaxed mb-6 flex-grow">Practise improvisation or sketch new ideas with a large collection of scales for every style and key, on the keyboard and on the staff.</p>
+                    <div class="shot-frame aspect-6/5">
+                        <img src="KeysFeatures.png" alt="Scales in Pianoo, shown on the staff and on the keyboard" loading="lazy">
                     </div>
                 </div>
 
-                <!-- Feature 3: Progressions -->
-                <div class="group relative bg-white border border-neutral-200 hover:border-brand-500/30 rounded-3xl p-6 transition-all hover:shadow-xl hover:shadow-brand-500/5 reveal delay-300 flex flex-col">
-                    <div class="w-12 h-12 bg-brand-100 rounded-2xl flex items-center justify-center text-brand-600 text-2xl mb-6">
-                        <i class="ph ph-playlist"></i>
+                <!-- Progressions -->
+                <div class="p-6 flex flex-col bg-ink reveal">
+                    <div class="lbl mb-4">C · Progressions</div>
+                    <div class="flex items-baseline justify-between gap-4 mb-2">
+                        <h3 class="text-lg font-semibold text-strong">Chord progressions</h3>
+                        <span class="font-mono text-sm text-brand">55</span>
                     </div>
-                    <h3 class="text-xl font-bold text-neutral-900 mb-2">Progressions</h3>
-                    <div class="text-brand-600 font-bold text-sm mb-3">55 Progressions</div>
-                    <p class="text-neutral-600 text-sm leading-relaxed mb-6 flex-grow">
-                        Understand relationships and experiment with familiar progressions to inspire your songwriting.
-                    </p>
-                    <div class="aspect-4/3 overflow-hidden rounded-xl shadow-lg border border-neutral-200 reveal delay-200">
-                        <img src="ProgressionsFeature.png" 
-                            alt="Screenshot of the progressions view" 
-                            class="w-full h-full object-cover"
-                            onerror="this.onerror=null;this.src='https://placehold.co/400x300/f3f4f6/9ca3af?text=Progression+Screenshot+missing'">
+                    <p class="text-muted text-sm leading-relaxed mb-6 flex-grow">Understand how chords relate and experiment with familiar progressions to inspire your songwriting. With Roman numerals.</p>
+                    <div class="shot-frame aspect-6/5">
+                        <img src="ProgressionsFeature.png" alt="Chord progressions in Pianoo with chords and Roman numerals" loading="lazy">
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-
-    <!-- Showcase Section with Placeholders -->
-    <section id="showcase" class="py-24 bg-neutral-50 border-t border-neutral-100">
-        <div class="max-w-7xl mx-auto px-6">
-            <!-- Item 1 -->
-            <div class="flex flex-col lg:flex-row items-center gap-16 reveal mb-32">
-                <div class="w-full lg:w-1/2 relative">
-                    <!-- Simple 4:3 Placeholder for Collections Screenshot -->
-                      <div class="relative aspect-4/3 flex items-center justify-center group">
-                        <div class="absolute inset-0"></div>
-                        <div class="text-center relative z-10 flex flex-col items-center gap-3 reveal delay-200">
-                            <img src="Favorites.png" 
-                            alt="Screenshot der Akkordbibliothek" 
-                            class="w-full h-full object-cover">
-                        </div>
+    <!-- 02 Collections -->
+    <section id="collections" class="py-20 lg:py-28 border-b border-line bg-panel/60 scroll-mt-16">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex items-center gap-4 mb-12 reveal">
+                <span class="font-mono text-xs text-brand">02</span>
+                <span class="font-mono text-xs uppercase tracking-[0.18em] text-muted">Favorites and Collections</span>
+                <span class="h-px flex-1 bg-line"></span>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <figure class="reveal">
+                    <div class="shot-frame">
+                        <img src="Favorites.png" alt="Favorites and collections in Pianoo" loading="lazy">
                     </div>
-                     
-                </div>
-                <div class="w-full lg:w-1/2">
-                    <h3 class="text-3xl font-display font-bold text-neutral-900 mb-4">Your Favorites and Collections. <br><span class="text-brand-500">Always available everywhere.</span></h3>
-                    <p class="text-neutral-600 text-lg mb-8 leading-relaxed">
-                        Save your favorite chords, scales, and progressions to Favorites or custom Collections for quick access while practicing or writing songs, and sync them across all your devices.
-                    </p>
-                    <ul class="space-y-4">
-                        <li class="flex items-center gap-3 text-neutral-700"><i class="ph ph-check-circle text-brand-500 text-xl"></i> Create your own Collections</li>
-                        <li class="flex items-center gap-3 text-neutral-700"><i class="ph ph-check-circle text-brand-500 text-xl"></i> Synchronise with iCloud</li>
-                    </ul>
+                    <figcaption class="lbl mt-4">Fig. 1 · Favorites and collections</figcaption>
+                </figure>
+                <div class="reveal">
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-strong mb-5">Your favorites, on every device.</h2>
+                    <p class="text-muted text-lg leading-relaxed mb-8">Save your favorite chords, scales and progressions to Favorites or your own Collections for quick access while practising or writing songs. They sync across all your devices.</p>
+                    <dl class="border border-line rounded-lg divide-y divide-[color:var(--line)] bg-ink">
+                        <div class="grid grid-cols-[8rem_1fr] gap-4 px-5 py-4">
+                            <dt class="lbl pt-0.5">Collections</dt>
+                            <dd class="text-sm text-text">Group chords, scales and progressions for a song or a lesson.</dd>
+                        </div>
+                        <div class="grid grid-cols-[8rem_1fr] gap-4 px-5 py-4">
+                            <dt class="lbl pt-0.5">Sync</dt>
+                            <dd class="text-sm text-text">Through your own iCloud, between iPhone, iPad and Mac.</dd>
+                        </div>
+                    </dl>
                 </div>
             </div>
-
-            <!-- Item 2 -->
-            <div class="flex flex-col-reverse lg:flex-row items-center gap-16 reveal">
-                <div class="w-full lg:w-1/2">
-                    <h3 class="text-3xl font-display font-bold text-neutral-900 mb-4">Intuitive User Interface. <br><span class="text-brand-500">Dark Mode & Themes.</span></h3>
-                    <p class="text-neutral-600 text-lg mb-6 leading-relaxed">
-                        Pianoo's clean and intuitive design ensures you can focus on your music without distractions. Navigate effortlessly through chords, scales, and progressions with a user-friendly interface.
-                    </p>
-                    <div class="flex gap-4 mt-8">
-                        <div class="px-4 py-2 rounded-lg bg-white border border-neutral-200 text-xs font-medium text-neutral-600 flex items-center gap-2">
-                            <i class="ph ph-moon text-lg text-neutral-800"></i> Dark Mode Support
-                        </div>
-                        <div class="px-4 py-2 rounded-lg bg-white border border-neutral-200 text-xs font-medium text-neutral-600 flex items-center gap-2">
-                            <i class="ph ph-swatches text-lg text-neutral-800"></i> Themes
-                        </div>
-                    </div>
-                </div>
-                <div class="w-full lg:w-1/2 relative">
-                     <!-- Simple 4:3 Placeholder for UI Screenshot -->
-                    <div class="relative aspect-4/3 flex items-center justify-center group">
-                        <div class="absolute inset-0"></div>
-                        <div class="text-center relative z-10 flex flex-col items-center gap-3 reveal delay-200">
-                            <img src="Darkmode.png" 
-                            alt="Screenshot der Akkordbibliothek" 
-                            class="w-full h-full object-cover">
-                        </div>
-                    </div>
-                </div>
-            </div>
-
         </div>
     </section>
 
-    <!-- CTA Section -->
-    <section class="py-32 relative overflow-hidden bg-neutral-900">
-        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-brand-900/30 via-neutral-900 to-neutral-900"></div>
-        
-        <div class="max-w-4xl mx-auto px-6 relative z-10 text-center reveal">
-            <h2 class="text-4xl md:text-5xl font-display font-bold text-white mb-6">Your musical companion</h2>
-            <p class="text-xl text-neutral-300 mb-10 max-w-2xl mx-auto">Whether you’re writing your first song or mastering jazz improvisation—Pianoo grows with you.</p>
-            <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="https://apps.apple.com/us/app/pianoo-chords-scales/id6476414349" class="px-10 py-4 bg-brand-500 text-white hover:bg-brand-600 rounded-full font-bold text-lg transition-all shadow-lg shadow-brand-500/30 hover:scale-105 flex items-center justify-center gap-2">
-                    <i class="ph ph-download-simple font-bold"></i>
-                    Download on the Appstore
+    <!-- 03 Design -->
+    <section id="design" class="py-20 lg:py-28 border-b border-line scroll-mt-16">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex items-center gap-4 mb-12 reveal">
+                <span class="font-mono text-xs text-brand">03</span>
+                <span class="font-mono text-xs uppercase tracking-[0.18em] text-muted">Design</span>
+                <span class="h-px flex-1 bg-line"></span>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="reveal lg:order-1 order-2">
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-strong mb-5">Clear interface. Dark Mode and themes.</h2>
+                    <p class="text-muted text-lg leading-relaxed mb-8">A calm, focused design keeps the music in front. Move through chords, scales and progressions without distractions, in light or dark and in the colours you like.</p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="inline-flex items-center gap-2 border border-line rounded-md px-3 py-2 font-mono text-xs text-muted"><i class="ph ph-moon text-base text-brand"></i> Dark Mode</span>
+                        <span class="inline-flex items-center gap-2 border border-line rounded-md px-3 py-2 font-mono text-xs text-muted"><i class="ph ph-swatches text-base text-brand"></i> Themes</span>
+                        <span class="inline-flex items-center gap-2 border border-line rounded-md px-3 py-2 font-mono text-xs text-muted"><i class="ph ph-piano-keys text-base text-brand"></i> MIDI input</span>
+                    </div>
+                </div>
+                <figure class="reveal lg:order-2 order-1">
+                    <div class="shot-frame">
+                        <img src="Darkmode.png" alt="Pianoo in Dark Mode with different colour themes" loading="lazy">
+                    </div>
+                    <figcaption class="lbl mt-4">Fig. 2 · Dark Mode and themes</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- 04 Who it is for -->
+    <section id="who" class="py-20 lg:py-28 border-b border-line bg-panel/60 scroll-mt-16">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex items-center gap-4 mb-12 reveal">
+                <span class="font-mono text-xs text-brand">04</span>
+                <span class="font-mono text-xs uppercase tracking-[0.18em] text-muted">Who it is for</span>
+                <span class="h-px flex-1 bg-line"></span>
+            </div>
+            <div class="max-w-2xl mb-12 reveal">
+                <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-strong mb-5">Made for musicians at every level.</h2>
+                <p class="text-muted text-lg leading-relaxed">Whether you're writing your first song or mastering jazz improvisation, Pianoo grows with you.</p>
+            </div>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-px bg-line border border-line rounded-lg overflow-hidden">
+                <div class="p-6 bg-ink reveal">
+                    <i class="ph ph-microphone-stage text-2xl text-brand"></i>
+                    <h3 class="mt-4 font-semibold text-strong">Songwriters</h3>
+                    <p class="mt-1 text-sm text-muted leading-relaxed">Find the next chord and try progressions in any key.</p>
+                </div>
+                <div class="p-6 bg-ink reveal">
+                    <i class="ph ph-piano-keys text-2xl text-brand"></i>
+                    <h3 class="mt-4 font-semibold text-strong">Pianists</h3>
+                    <p class="mt-1 text-sm text-muted leading-relaxed">See voicings and inversions right on the keys.</p>
+                </div>
+                <div class="p-6 bg-ink reveal">
+                    <i class="ph ph-faders text-2xl text-brand"></i>
+                    <h3 class="mt-4 font-semibold text-strong">Producers</h3>
+                    <p class="mt-1 text-sm text-muted leading-relaxed">Look up harmonies fast while you build a track.</p>
+                </div>
+                <div class="p-6 bg-ink reveal">
+                    <i class="ph ph-student text-2xl text-brand"></i>
+                    <h3 class="mt-4 font-semibold text-strong">Students</h3>
+                    <p class="mt-1 text-sm text-muted leading-relaxed">Learn chords and scales by seeing and hearing them.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download -->
+    <section id="download" class="py-20 lg:py-28 scroll-mt-16">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="border border-line rounded-lg bg-panel/60 p-8 md:p-12 grid md:grid-cols-[auto_1fr_auto] gap-8 items-center reveal">
+                <img src="AppIcon.png" alt="Pianoo" class="w-20 h-20 rounded-[1.1rem]">
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-semibold tracking-tight text-strong mb-2">Your musical companion for iPhone, iPad and Mac</h2>
+                    <p class="text-muted">Free to download, with an optional PRO upgrade.</p>
+                </div>
+                <a href="https://apps.apple.com/us/app/pianoo-chords-scales/id6476414349" target="_blank" rel="noopener" class="btn px-6 py-3.5 whitespace-nowrap">
+                    <i class="ph ph-apple-logo text-lg"></i>
+                    <span>Download on the App Store</span>
                 </a>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="bg-white border-t border-neutral-100 pt-16 pb-8">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid md:grid-cols-4 gap-12 mb-16">
-                <div class="col-span-1 md:col-span-2">
-                    <a href="#" class="text-2xl font-display font-bold text-neutral-900 flex items-center gap-2 mb-4">
-                        <img src="AppIcon.png" 
-                     alt="Pianoo App Icon" 
-                     class="w-8 h-8 rounded-lg shadow-lg shadow-brand-500/20 object-cover"
-                     onerror="this.onerror=null;this.src='https://placehold.co/32x32/cccccc/333333?text=Logo'">
-                        Pianoo
+    <footer class="border-t border-line pt-14 pb-8">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10 mb-14">
+                <div class="md:col-span-2">
+                    <a href="#" class="text-lg font-semibold tracking-tight text-strong flex items-center gap-2.5 mb-3">
+                        <img src="AppIcon.png" alt="Pianoo" class="w-7 h-7 rounded-md object-cover">
+                        <span>Pianoo</span>
                     </a>
-                    <p class="text-neutral-500 max-w-sm text-sm leading-relaxed">
-                        Your ultimate chord and scale library for iOS and Mac.
-                    </p>
+                    <p class="text-muted max-w-sm text-sm leading-relaxed">Your chord, scale and progression library for iPhone, iPad and Mac.</p>
                 </div>
                 <div>
-                    <h4 class="text-neutral-900 font-bold mb-4 text-sm uppercase tracking-wider">App</h4>
-                    <ul class="space-y-3 text-neutral-500 text-sm">
-                        <li><a href="#features" class="hover:text-brand-500 transition-colors">Features</a></li>
+                    <h4 class="lbl mb-4">App</h4>
+                    <ul class="space-y-2.5 text-muted text-sm">
+                        <li><a href="#features" class="hover:text-strong transition-colors">Features</a></li>
+                        <li><a href="#collections" class="hover:text-strong transition-colors">Collections</a></li>
+                        <li><a href="#design" class="hover:text-strong transition-colors">Design</a></li>
+                        <li><a href="#who" class="hover:text-strong transition-colors">Who it is for</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h4 class="text-neutral-900 font-bold mb-4 text-sm uppercase tracking-wider">Legal</h4>
-                    <ul class="space-y-3 text-neutral-500 text-sm">
-                        <li><a href="terms.html" class="hover:text-brand-500 transition-colors">Imprint</a></li>
-                        <li><a href="terms.html" class="hover:text-brand-500 transition-colors">Terms</a></li>
+                    <h4 class="lbl mb-4">Legal</h4>
+                    <ul class="space-y-2.5 text-muted text-sm">
+                        <li><a href="terms.html" class="hover:text-strong transition-colors">Imprint</a></li>
+                        <li><a href="terms.html" class="hover:text-strong transition-colors">Terms</a></li>
                     </ul>
                 </div>
             </div>
-            <div class="border-t border-neutral-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-                <p class="text-neutral-500 text-xs">© 2025 Pianoo. All rights reserved.</p>
-                <div class="flex gap-6 text-neutral-400">
-                    <a href="https://www.instagram.com/pianoo.app/" class="hover:text-brand-500 transition-colors"><i class="ph ph-instagram-logo text-xl"></i></a>
+            <div class="border-t border-line pt-6 flex flex-col md:flex-row justify-between items-center gap-3 font-mono text-[11px] text-dim">
+                <p>© 2026 Sebastian Boldt</p>
+                <div class="flex items-center gap-6">
+                    <a href="https://www.instagram.com/pianoo.app/" class="hover:text-strong transition-colors flex items-center gap-1.5"><i class="ph ph-instagram-logo text-sm"></i> Instagram</a>
+                    <a href="https://sebastianboldt.io" class="hover:text-strong transition-colors">sebastianboldt.io</a>
                 </div>
             </div>
         </div>
     </footer>
+</main>
 
-    <!-- Scripts -->
     <script>
+        // Keyboard ruler: 14 white keys (two octaves from C), black keys on top, Cmaj9 lit (C E G B D)
+        (() => {
+            const svg = document.getElementById('keys');
+            const labels = document.getElementById('key-labels');
+            const ns = 'http://www.w3.org/2000/svg';
+            const names = ['C', 'D', 'E', 'F', 'G', 'A', 'B'];
+            const litWhite = new Set([0, 2, 4, 6, 8]);   // C E G B D
+            svg.innerHTML = `<defs><linearGradient id="keyLit" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="rgb(var(--violet))"/><stop offset="1" stop-color="rgb(var(--brand))"/></linearGradient></defs>`;
+            for (let i = 0; i < 14; i++) {
+                const r = document.createElementNS(ns, 'rect');
+                r.setAttribute('x', i); r.setAttribute('y', 0); r.setAttribute('width', 1); r.setAttribute('height', 10);
+                r.setAttribute('class', litWhite.has(i) ? 'w on' : 'w');
+                svg.appendChild(r);
+            }
+            for (let o = 0; o < 2; o++) {
+                for (const after of [0, 1, 3, 4, 5]) {
+                    const r = document.createElementNS(ns, 'rect');
+                    r.setAttribute('x', o * 7 + after + 1 - 0.3); r.setAttribute('y', 0);
+                    r.setAttribute('width', 0.6); r.setAttribute('height', 6);
+                    r.setAttribute('class', 'b');
+                    svg.appendChild(r);
+                }
+            }
+            labels.innerHTML = Array.from({ length: 14 }, (_, i) => {
+                const name = names[i % 7] + (i % 7 === 0 ? (3 + Math.floor(i / 7)) : '');
+                const cls = litWhite.has(i) ? 'text-brand' : '';
+                return `<span class="${cls}" style="left: ${((i + 0.5) / 14 * 100).toFixed(4)}%">${name}</span>`;
+            }).join('');
+        })();
+
+        // Theme switch: light by default, the choice is remembered
+        const themeMeta = document.querySelector('meta[name="theme-color"]');
+        const syncThemeMeta = () => {
+            themeMeta.content = document.documentElement.classList.contains('dark') ? '#0C0C10' : '#FFFFFF';
+        };
+        document.getElementById('theme-toggle').addEventListener('click', () => {
+            const dark = document.documentElement.classList.toggle('dark');
+            try { localStorage.setItem('pianoo-theme', dark ? 'dark' : 'light'); } catch (e) {}
+            syncThemeMeta();
+        });
+        syncThemeMeta();
+
         // Mobile Menu Toggle
         function toggleMenu() {
             const menu = document.getElementById('mobile-menu');
@@ -427,34 +596,31 @@
             menu.classList.toggle('flex');
         }
 
-        // Navbar Blur Effect on Scroll
-        window.addEventListener('scroll', () => {
-            const nav = document.getElementById('navbar');
-            if (window.scrollY > 50) {
-                nav.classList.add('glass', 'shadow-sm');
-            } else {
-                nav.classList.remove('glass', 'shadow-sm');
-            }
-        });
+        // Nav gets a background once the page scrolls
+        const nav = document.getElementById('navbar');
+        const onScroll = () => nav.classList.toggle('nav-solid', window.scrollY > 24);
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
 
-        // Intersection Observer for Fade-in Animations
-        const observerOptions = {
-            root: null,
-            rootMargin: '0px',
-            threshold: 0.1
-        };
-
-        const observer = new IntersectionObserver((entries, observer) => {
+        // Sections fade in once
+        const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
                 }
             });
-        }, observerOptions);
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-        document.querySelectorAll('.reveal').forEach(el => {
-            observer.observe(el);
-        });
+        // Fallback next to the observer: reveal whatever is in view on load and while scrolling
+        const revealInView = () => {
+            document.querySelectorAll('.reveal:not(.active)').forEach(el => {
+                if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('active');
+            });
+        };
+        window.addEventListener('load', revealInView);
+        window.addEventListener('scroll', revealInView, { passive: true });
     </script>
 </body>
 </html>
