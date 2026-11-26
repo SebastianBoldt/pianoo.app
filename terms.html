@@ -13,12 +13,6 @@
     <link rel="shortcut icon" href="favicon/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
 
-    <!-- Theme: shared with the landing page. Runs first to avoid a flash. -->
-    <script>
-        try {
-            if (localStorage.getItem('pianoo-theme') === 'dark') document.documentElement.classList.add('dark');
-        } catch (e) {}
-    </script>
 
     <!-- Google Fonts: IBM Plex Sans (text) & IBM Plex Mono (labels) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +27,6 @@
     <script>
         const token = name => `rgb(var(--${name}) / <alpha-value>)`;
         tailwind.config = {
-            darkMode: 'class',
             theme: {
                 extend: {
                     fontFamily: {
@@ -62,18 +55,6 @@
             --line: rgba(27, 27, 36, 0.12);
             --line-strong: rgba(27, 27, 36, 0.24);
             --motif: rgba(27, 27, 36, 0.07);
-        }
-        html.dark {
-            --ink: 12 12 16;
-            --panel: 20 20 27;
-            --strong: 255 255 255;
-            --text: 232 232 238;
-            --muted: 146 146 160;
-            --dim: 112 112 126;
-            --brand: 131 127 240;
-            --line: rgba(255, 255, 255, 0.09);
-            --line-strong: rgba(255, 255, 255, 0.18);
-            --motif: rgba(255, 255, 255, 0.06);
         }
         body { font-feature-settings: "ss01", "tnum"; }
         .lbl {
@@ -105,18 +86,6 @@
             outline: 2px solid rgb(var(--brand));
             outline-offset: 3px;
         }
-        .icon-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 2rem;
-            height: 2rem;
-            border: 1px solid var(--line-strong);
-            border-radius: 6px;
-            color: rgb(var(--muted));
-        }
-        .icon-btn:hover { color: rgb(var(--strong)); }
-        html.dark .icon-moon, html:not(.dark) .icon-sun { display: none; }
 
         /* Legal text */
         .legal-section + .legal-section { margin-top: 5rem; }
@@ -174,9 +143,6 @@
                     <a href="#terms" class="hover:text-strong transition-colors">Terms</a>
                     <a href="#imprint" class="hover:text-strong transition-colors">Imprint</a>
                 </div>
-                <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch between light and dark mode">
-                    <i class="ph ph-moon icon-moon"></i><i class="ph ph-sun icon-sun"></i>
-                </button>
                 <a href="index.html" class="text-sm text-muted hover:text-strong transition-colors flex items-center gap-1.5"><i class="ph ph-arrow-left"></i><span>pianoo.app</span></a>
             </div>
         </div>
@@ -492,17 +458,6 @@ Deutschland</p>
 </main>
 
     <script>
-        // Theme switch: the choice is shared with the landing page
-        const themeColor = document.querySelector('meta[name="theme-color"]');
-        const syncTheme = () => {
-            themeColor.content = document.documentElement.classList.contains('dark') ? '#0C0C10' : '#FFFFFF';
-        };
-        document.getElementById('theme-toggle').addEventListener('click', () => {
-            const dark = document.documentElement.classList.toggle('dark');
-            try { localStorage.setItem('pianoo-theme', dark ? 'dark' : 'light'); } catch (e) {}
-            syncTheme();
-        });
-        syncTheme();
 
         // Nav gets a background once the page scrolls
         const nav = document.getElementById('navbar');

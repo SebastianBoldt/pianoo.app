@@ -13,12 +13,6 @@
     <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
     <link rel="manifest" href="favicon/site.webmanifest" />
 
-    <!-- Theme: light by default, dark only if chosen before. Runs first to avoid a flash. -->
-    <script>
-        try {
-            if (localStorage.getItem('pianoo-theme') === 'dark') document.documentElement.classList.add('dark');
-        } catch (e) {}
-    </script>
 
     <!-- Google Fonts: IBM Plex Sans (text) & IBM Plex Mono (labels, values) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,7 +28,6 @@
     <script>
         const token = name => `rgb(var(--${name}) / <alpha-value>)`;
         tailwind.config = {
-            darkMode: 'class',
             theme: {
                 extend: {
                     fontFamily: {
@@ -78,22 +71,6 @@
             --key-white: 255 255 255;
             --key-black: 42 42 53;
             --shot-shadow: rgba(27, 27, 36, 0.35);
-        }
-        html.dark {
-            --ink: 12 12 16;
-            --panel: 20 20 27;
-            --strong: 255 255 255;
-            --text: 232 232 238;
-            --muted: 146 146 160;
-            --dim: 112 112 126;
-            --brand: 131 127 240;    /* lighter indigo for contrast on dark */
-            --violet: 190 116 232;
-            --line: rgba(255, 255, 255, 0.09);
-            --line-strong: rgba(255, 255, 255, 0.18);
-            --staff: rgba(255, 255, 255, 0.06);
-            --key-white: 34 34 44;
-            --key-black: 8 8 11;
-            --shot-shadow: rgba(0, 0, 0, 0.8);
         }
 
         body {
@@ -171,24 +148,6 @@
             outline: 2px solid rgb(var(--brand));
             outline-offset: 3px;
         }
-        .icon-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 2rem;
-            height: 2rem;
-            border: 1px solid var(--line-strong);
-            border-radius: 6px;
-            color: rgb(var(--muted));
-        }
-        .icon-btn:hover {
-            color: rgb(var(--strong));
-        }
-        /* the icon shows the mode you switch to */
-        html.dark .icon-moon,
-        html:not(.dark) .icon-sun {
-            display: none;
-        }
 
         /* Screenshots: thin frame, hairline, soft drop shadow. They stay light in both themes, like the app's store images. */
         .shot-frame {
@@ -245,11 +204,6 @@
                     <a href="#design" class="hover:text-strong transition-colors">Design</a>
                     <a href="#who" class="hover:text-strong transition-colors">Who it is for</a>
                 </div>
-
-                <!-- Theme -->
-                <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch between light and dark mode">
-                    <i class="ph ph-moon icon-moon"></i><i class="ph ph-sun icon-sun"></i>
-                </button>
 
                 <a href="https://apps.apple.com/us/app/pianoo-chords-scales/id6476414349" target="_blank" rel="noopener" class="btn px-4 py-2 text-sm hidden sm:inline-flex">Download</a>
 
@@ -577,17 +531,6 @@
             }).join('');
         })();
 
-        // Theme switch: light by default, the choice is remembered
-        const themeMeta = document.querySelector('meta[name="theme-color"]');
-        const syncThemeMeta = () => {
-            themeMeta.content = document.documentElement.classList.contains('dark') ? '#0C0C10' : '#FFFFFF';
-        };
-        document.getElementById('theme-toggle').addEventListener('click', () => {
-            const dark = document.documentElement.classList.toggle('dark');
-            try { localStorage.setItem('pianoo-theme', dark ? 'dark' : 'light'); } catch (e) {}
-            syncThemeMeta();
-        });
-        syncThemeMeta();
 
         // Mobile Menu Toggle
         function toggleMenu() {
