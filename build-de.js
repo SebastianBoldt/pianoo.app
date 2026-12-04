@@ -52,7 +52,7 @@ swap('<link rel="canonical" href="https://pianoo.app/">', '<link rel="canonical"
 html = html.replace(/apps\.apple\.com\/us\/app/g, 'apps.apple.com/de/app');
 
 // Feature images that exist with the German interface
-['FinderFeature', 'SyncFeature', 'DarkmodeFeature'].forEach(name => {
+['FinderFeature', 'SyncFeature', 'DarkmodeFeature', 'OwnProgressionsFeature', 'CollectionsFeature', 'PlaybackFeature'].forEach(name => {
     swap(`/${name}.png`, `/${name}-de.png`);
 });
 
