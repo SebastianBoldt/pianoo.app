@@ -70,8 +70,6 @@
             --line: rgba(27, 27, 36, 0.12);
             --line-strong: rgba(27, 27, 36, 0.24);
             --staff: rgba(27, 27, 36, 0.07);
-            --key-white: 255 255 255;
-            --key-black: 42 42 53;
             --shot-shadow: rgba(27, 27, 36, 0.35);
         }
 
@@ -101,17 +99,33 @@
             mask-composite: intersect;
         }
 
-        /* Keyboard ruler under the hero: two octaves, the chord's keys lit. One coordinate system
-           (x = white keys), so it stretches to every width. */
+        /* Keyboard ruler under the hero: two octaves, the chord's keys lit. Keys look as in the app
+           (PianoKeyAppearance): gradients, bottom corners rounded, thin outline, soft shadow, grey frame. */
         .keys {
-            display: block;
-            width: 100%;
-            height: 44px;
+            position: relative;
+            display: flex;
+            height: 76px;
+            border: 1px solid rgb(128 128 128);
+            border-radius: 12px;
+            overflow: hidden;
+            background: rgb(184 184 184);
         }
-        .keys .w { fill: rgb(var(--key-white)); stroke: var(--line-strong); }
-        .keys .b { fill: rgb(var(--key-black)); }
-        .keys .on { fill: url(#keyLit); }
-        .keys rect { vector-effect: non-scaling-stroke; stroke-width: 1; }
+        .keys i {
+            border: solid rgb(51 51 51 / 0.8);
+            border-width: 0 0.5px 0.5px;
+            border-radius: 0 0 10px 10px;
+            box-shadow: 0 3px 3px rgb(0 0 0 / 0.2);
+        }
+        .keys .w { flex: 1; background: linear-gradient(#fff, #ccc); }
+        .keys .b {
+            position: absolute;
+            top: 0;
+            width: calc(100% / 14 * 26 / 30);
+            height: 60%;
+            transform: translateX(-50%);
+            background: linear-gradient(#4d4d4d, #1a1a1a);
+        }
+        .keys .on { background: linear-gradient(to bottom right, rgb(var(--violet)), rgb(var(--brand))); }
         .key-labels {
             position: relative;
             height: 1rem;
@@ -400,7 +414,7 @@
             </div>
             <!-- Two octaves from C, Cmaj9 lit: C E G B D -->
             <div class="max-w-6xl mx-auto px-6 pb-4" aria-hidden="true">
-                <svg class="keys" id="keys" viewBox="0 0 14 10" preserveAspectRatio="none"></svg>
+                <div class="keys" id="keys"></div>
                 <div class="key-labels font-mono text-[10px] text-dim mt-1.5" id="key-labels"></div>
             </div>
         </div>
@@ -742,28 +756,16 @@
     <script>
         // Keyboard ruler: 14 white keys (two octaves from C), black keys on top, Cmaj9 lit (C E G B D)
         (() => {
-            const svg = document.getElementById('keys');
+            const keys = document.getElementById('keys');
             const labels = document.getElementById('key-labels');
-            const ns = 'http://www.w3.org/2000/svg';
             const names = ['C', 'D', 'E', 'F', 'G', 'A', 'B'];
             const litWhite = new Set([0, 2, 4, 6, 8]);   // C E G B D
-            svg.innerHTML = `<defs><linearGradient id="keyLit" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="rgb(var(--violet))"/><stop offset="1" stop-color="rgb(var(--brand))"/></linearGradient></defs>`;
-            for (let i = 0; i < 14; i++) {
-                const r = document.createElementNS(ns, 'rect');
-                r.setAttribute('x', i); r.setAttribute('y', 0); r.setAttribute('width', 1); r.setAttribute('height', 10);
-                r.setAttribute('class', litWhite.has(i) ? 'w on' : 'w');
-                svg.appendChild(r);
-            }
+            let html = '';
+            for (let i = 0; i < 14; i++) html += `<i class="${litWhite.has(i) ? 'w on' : 'w'}"></i>`;
             for (let o = 0; o < 2; o++) {
-                for (const after of [0, 1, 3, 4, 5]) {
-                    const r = document.createElementNS(ns, 'rect');
-                    r.setAttribute('x', o * 7 + after + 1 - 0.3); r.setAttribute('y', 0);
-                    r.setAttribute('width', 0.6); r.setAttribute('height', 6);
-                    r.setAttribute('class', 'b');
-                    svg.appendChild(r);
-                }
+                for (const after of [0, 1, 3, 4, 5]) html += `<i class="b" style="left: ${((o * 7 + after + 1) / 14 * 100).toFixed(4)}%"></i>`;
             }
+            keys.innerHTML = html;
             labels.innerHTML = Array.from({ length: 14 }, (_, i) => {
                 const name = names[i % 7] + (i % 7 === 0 ? (3 + Math.floor(i / 7)) : '');
                 const cls = litWhite.has(i) ? 'text-brand' : '';
