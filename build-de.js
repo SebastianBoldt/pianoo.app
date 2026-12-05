@@ -3,7 +3,7 @@
 //
 // index.html is the English page and the source of truth for markup.
 // This script fills every data-i18n element and data-i18n-attr attribute with German,
-// and adjusts the head (lang, title, description, canonical) and the language switch.
+// and adjusts the head (lang, title, description, canonical, Open Graph, structured data) and the language switch.
 
 const fs = require('fs');
 const path = require('path');
@@ -43,18 +43,42 @@ const swap = (from, to) => {
     if (!html.includes(from)) throw new Error('Not found in index.html: ' + from);
     html = html.replace(from, to);
 };
+const content = (selector, text) => {
+    const pattern = new RegExp(`(<meta ${selector} content=")[^"]*(")`);
+    if (!pattern.test(html)) throw new Error('Meta tag not found: ' + selector);
+    html = html.replace(pattern, `$1${attr(text)}$2`);
+};
 swap('<html lang="en"', '<html lang="de"');
 html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${DE['meta.title'].replace(/&/g, '&amp;')}</title>`);
-html = html.replace(/(<meta name="description" content=")[^"]*(")/, `$1${attr(DE['meta.description'])}$2`);
+content('name="description"', DE['meta.description']);
+content('property="og:title"', DE['meta.title']);
+content('property="og:description"', DE['meta.description']);
+content('name="twitter:title"', DE['meta.title']);
+content('name="twitter:description"', DE['meta.description']);
+content('property="og:locale"', 'de_DE');
+content('property="og:url"', 'https://pianoo.app/de/');
 swap('<link rel="canonical" href="https://pianoo.app/">', '<link rel="canonical" href="https://pianoo.app/de/">');
 
 // German App Store page
 html = html.replace(/apps\.apple\.com\/us\/app/g, 'apps.apple.com/de/app');
 
-// Feature images that exist with the German interface
-['FinderFeature', 'SyncFeature', 'DarkmodeFeature', 'OwnProgressionsFeature', 'CollectionsFeature', 'PlaybackFeature'].forEach(name => {
-    swap(`/${name}.png`, `/${name}-de.png`);
-});
+// Structured data: German texts and address
+const json = (key, value) => {
+    const pattern = new RegExp(`("${key}": )"[^"]*"`);
+    if (!pattern.test(html)) throw new Error('Structured data key not found: ' + key);
+    html = html.replace(pattern, `$1${JSON.stringify(value)}`);
+};
+json('description', DE['meta.description']);
+json('keywords', DE['meta.keywords']);
+json('featureList', DE['meta.featureList']);
+swap('"description": "Free with optional one-time PRO upgrade"', `"description": ${JSON.stringify(DE['meta.offer'])}`);
+swap('"url": "https://pianoo.app/",\n        "installUrl"', '"url": "https://pianoo.app/de/",\n        "installUrl"');
+
+// German link preview image (og:image, twitter:image, structured data)
+html = html.replace(/pianoo-og\.png/g, 'pianoo-og-de.png');
+
+// Pictures with the German interface
+html = html.replace(/(\/img\/[\w-]+)-en\.webp/g, '$1-de.webp');
 
 // Language switch
 swap('<a href="/" data-lang="en" hreflang="en" aria-current="true">EN</a>', '<a href="/" data-lang="en" hreflang="en">EN</a>');

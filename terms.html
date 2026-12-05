@@ -22,26 +22,6 @@
     <!-- Phosphor Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css">
 
-    <!-- Tailwind CSS. Colours point at the CSS variables below. -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        const token = name => `rgb(var(--${name}) / <alpha-value>)`;
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
-                        mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
-                    },
-                    colors: {
-                        ink: token('ink'), panel: token('panel'), strong: token('strong'), text: token('text'),
-                        muted: token('muted'), dim: token('dim'), brand: token('brand'), line: 'var(--line)',
-                    },
-                },
-            },
-        };
-    </script>
-
     <style>
         /* Same colour tokens as the landing page */
         :root {
@@ -126,6 +106,9 @@
             text-underline-offset: 3px;
         }
     </style>
+
+    <!-- Tailwind CSS, built into one file (npm run build:css) -->
+    <link rel="stylesheet" href="/site.css">
 </head>
 <body class="bg-ink text-text font-sans antialiased selection:bg-brand selection:text-white overflow-x-hidden">
 

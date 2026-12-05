@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- Template for the link preview images (og:image). Not linked from the site.
+     Render 1200 x 630 with headless Chrome, see README.md:
+       pianoo-og.png     og.html
+       pianoo-og-de.png  og.html?lang=de -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<title>Pianoo link preview</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+    html, body { margin: 0; }
+    body {
+        width: 1200px; height: 630px; overflow: hidden; position: relative;
+        background: #fff; color: #1B1B24;
+        font-family: "IBM Plex Sans", system-ui, sans-serif;
+    }
+    .text { position: absolute; left: 72px; top: 0; bottom: 0; width: 560px; display: flex; flex-direction: column; justify-content: center; }
+    .brand { display: flex; align-items: center; gap: 18px; font-size: 44px; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 44px; }
+    .brand img { width: 76px; height: 76px; border-radius: 17px; }
+    h1 { font-size: 58px; line-height: 1.06; font-weight: 600; letter-spacing: -0.025em; margin: 0 0 26px; }
+    .label { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 19px; letter-spacing: 0.14em; text-transform: uppercase; color: #5C5C6C; display: flex; align-items: center; gap: 14px; }
+    .label i { width: 10px; height: 10px; border-radius: 50%; background: #5753D5; flex: none; }
+    .shot { position: absolute; width: 262px; border-radius: 36px; overflow: hidden; border: 5px solid #2a2a35; box-shadow: 0 30px 60px -20px rgba(27, 27, 36, 0.4); background: #f2f2f7; }
+    .shot img { display: block; width: 100%; }
+</style>
+</head>
+<body>
+    <div class="text">
+        <div class="brand"><img src="AppIcon.png" alt=""><div>Pianoo</div></div>
+        <h1 id="h1">Piano chords, scales and progressions.</h1>
+        <div class="label"><i></i><span id="label">Chord library · iPhone, iPad, Mac</span></div>
+    </div>
+    <div class="shot" style="left: 890px; top: 96px"><img id="back" src="img/hero-chords-en.webp" alt=""></div>
+    <div class="shot" style="left: 668px; top: 56px"><img id="front" src="img/hero-scale-en.webp" alt=""></div>
+    <script>
+        if (new URLSearchParams(location.search).get('lang') === 'de') {
+            document.documentElement.lang = 'de';
+            document.getElementById('h1').textContent = 'Klavier-Akkorde, Tonleitern und Akkordfolgen.';
+            document.getElementById('label').textContent = 'Akkord-Bibliothek · iPhone, iPad, Mac';
+            document.getElementById('back').src = 'img/hero-chords-de.webp';
+            document.getElementById('front').src = 'img/hero-scale-de.webp';
+        }
+    </script>
+</body>
+</html>
