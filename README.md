@@ -23,7 +23,7 @@ The pages load one prebuilt stylesheet, `site.css`, instead of Tailwind's browse
 
 ## Pictures
 
-`img/<name>-en.webp` and `img/<name>-de.webp` are slices of app screenshots (iPhone Pro Max simulator, 1320 px wide, scaled to 800 px). The phone frame around them is CSS (`.phone` in `index.html`); `--w`, `--x` and `--y` on a `.phone` set how far it is zoomed in and where it sits. The app's debug launch arguments open the scenes, see `appstore-connect-resources/screenshots/capture.sh` in the app repo.
+`img/<name>-en.webp` and `img/<name>-de.webp` are slices of app screenshots in light mode, `img/<name>-dark-en.webp` and `img/<name>-dark-de.webp` the same slices in dark mode (the theme button swaps them). They are slices of app screenshots (iPhone Pro Max simulator, 1320 px wide, scaled to 800 px). The phone frame around them is CSS (`.phone` in `index.html`); `--w`, `--x` and `--y` on a `.phone` set how far it is zoomed in and where it sits. The app's debug launch arguments open the scenes, see `appstore-connect-resources/screenshots/capture.sh` in the app repo.
 
 `pianoo-og.png` and `pianoo-og-de.png` are the link preview images (1200 x 630), rendered from `og.html` with headless Chrome while the dev server runs:
 

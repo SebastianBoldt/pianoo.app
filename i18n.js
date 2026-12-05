@@ -11,10 +11,11 @@
 
 const I18N = { tables: { DE: {
     "meta.title": "Pianoo - Klavier-Akkorde, Tonleitern & Akkordfolgen als App",
-    "meta.description": "Klavier-Akkorde, Tonleitern und Akkordfolgen in jeder Tonart nachschlagen. Mit Akkord-Finder, Tonleiter-Finder, Fingersatz, Noten und Klavierklang. Für iPhone, iPad und Mac.",
+    "meta.description": "Klavier-Akkorde, Tonleitern und Akkordfolgen in jeder Tonart nachschlagen. Mit Akkord-Finder, Fingersatz, Noten und Klavierklang. Für iPhone, iPad und Mac.",
     "meta.keywords": "Klavier Akkorde, Tonleitern Klavier, Akkordfolgen, Akkord-Finder, Tonleiter-Finder, Fingersatz Klavier, Akkordtabelle, Umkehrungen, Harmonielehre, Klavier lernen, MIDI-Keyboard",
     "meta.featureList": "178 Akkordtypen, 110 Tonleitern, 55 Akkordfolgen, Akkord-Finder, Tonleiter-Finder, Fingersatz, Notenzeile mit Violin-, Bass- und Altschlüssel, eigene Akkordfolgen, MIDI-Eingang, MIDI-Export",
     "meta.offer": "Kostenlos, mit optionalem einmaligem PRO-Upgrade",
+    "theme.toggle": "Zwischen hellem und dunklem Modus wechseln",
     "nav.features": "Funktionen",
     "nav.who": "Für wen",
     "cta.short": "Laden",

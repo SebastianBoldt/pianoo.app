@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="apple-itunes-app" content="app-id=6476414349">
     <title>Pianoo - Piano Chords, Scales &amp; Chord Progressions App</title>
-    <meta name="description" content="Look up piano chords, scales and chord progressions in every key. With chord finder, scale finder, fingering, sheet music and piano sound. For iPhone, iPad and Mac.">
+    <meta name="description" content="Look up piano chords, scales and chord progressions in every key. With chord finder, fingering, sheet music and piano sound. For iPhone, iPad and Mac.">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#FFFFFF">
     <link rel="canonical" href="https://pianoo.app/">
@@ -19,7 +19,7 @@
     <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://pianoo.app/">
     <meta property="og:title" content="Pianoo - Piano Chords, Scales &amp; Chord Progressions App">
-    <meta property="og:description" content="Look up piano chords, scales and chord progressions in every key. With chord finder, scale finder, fingering, sheet music and piano sound. For iPhone, iPad and Mac.">
+    <meta property="og:description" content="Look up piano chords, scales and chord progressions in every key. With chord finder, fingering, sheet music and piano sound. For iPhone, iPad and Mac.">
     <meta property="og:image" content="https://pianoo.app/pianoo-og.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -27,7 +27,7 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Pianoo - Piano Chords, Scales &amp; Chord Progressions App">
-    <meta name="twitter:description" content="Look up piano chords, scales and chord progressions in every key. With chord finder, scale finder, fingering, sheet music and piano sound. For iPhone, iPad and Mac.">
+    <meta name="twitter:description" content="Look up piano chords, scales and chord progressions in every key. With chord finder, fingering, sheet music and piano sound. For iPhone, iPad and Mac.">
     <meta name="twitter:image" content="https://pianoo.app/pianoo-og.png">
 
     <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96" />
@@ -64,14 +64,34 @@
             --strong: 27 27 36;
             --text: 42 42 53;
             --muted: 92 92 108;
-            --dim: 112 112 128;
+            --dim: 100 100 116;
             --brand: 87 83 213;
             --violet: 174 82 222;
             --line: rgba(27, 27, 36, 0.12);
             --line-strong: rgba(27, 27, 36, 0.24);
             --staff: rgba(27, 27, 36, 0.07);
             --shot-shadow: rgba(27, 27, 36, 0.35);
+            --phone-frame: #c9c9d3;
+            --phone-screen: #f2f2f7;
         }
+        html.dark {
+            --ink: 12 12 16;
+            --panel: 20 20 27;
+            --strong: 255 255 255;
+            --text: 232 232 238;
+            --muted: 152 152 168;
+            --dim: 128 128 144;
+            --brand: 132 128 244;    /* lighter, so indigo text stays readable on the dark page */
+            --violet: 191 110 232;
+            --line: rgba(255, 255, 255, 0.1);
+            --line-strong: rgba(255, 255, 255, 0.2);
+            --staff: rgba(255, 255, 255, 0.05);
+            --shot-shadow: rgba(0, 0, 0, 0.8);
+            --phone-frame: #3a3a46;
+            --phone-screen: #000;
+        }
+        /* White button text needs the darker indigo in both themes */
+        html.dark .btn { background: #5753D5; }
 
         body {
             font-feature-settings: "ss01", "tnum";
@@ -165,6 +185,25 @@
             outline-offset: 3px;
         }
 
+        .icon-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            border: 1px solid var(--line-strong);
+            border-radius: 6px;
+            color: rgb(var(--muted));
+        }
+        .icon-btn:hover {
+            color: rgb(var(--strong));
+        }
+        /* the icon shows the mode you switch to */
+        html.dark .icon-moon,
+        html:not(.dark) .icon-sun {
+            display: none;
+        }
+
         .switch {
             display: inline-flex;
             border: 1px solid var(--line-strong);
@@ -201,10 +240,10 @@
             --frame: calc(var(--w, 88) * 0.016cqw);
             --corner: calc(var(--w, 88) * 0.15cqw);
             width: calc(var(--w, 88) * 1cqw);
-            border: var(--frame) solid #c9c9d3;
+            border: var(--frame) solid var(--phone-frame);
             border-radius: var(--corner) var(--corner) 0 0;
             overflow: hidden;
-            background: #f2f2f7;
+            background: var(--phone-screen);
         }
         .phone img {
             display: block;
@@ -277,7 +316,7 @@
         "alternateName": "Pianoo - Chords and Scales",
         "operatingSystem": "iOS, iPadOS, macOS",
         "applicationCategory": "MusicApplication",
-        "description": "Look up piano chords, scales and chord progressions in every key. With chord finder, scale finder, fingering, sheet music and piano sound. For iPhone, iPad and Mac.",
+        "description": "Look up piano chords, scales and chord progressions in every key. With chord finder, fingering, sheet music and piano sound. For iPhone, iPad and Mac.",
         "keywords": "piano chords, piano scales, chord progressions, chord finder, scale finder, piano fingering, chord chart, chord inversions, music theory, learn piano, MIDI keyboard",
         "featureList": "178 chord types, 110 scales, 55 chord progressions, chord finder, scale finder, fingering, staff with treble, bass and alto clef, own chord progressions, MIDI input, MIDI export",
         "inLanguage": ["en", "de"],
@@ -317,7 +356,7 @@
     <nav class="fixed w-full z-50 top-0 transition-colors duration-200" id="navbar">
         <div class="max-w-6xl mx-auto px-6 h-16 flex justify-between items-center gap-4">
             <a href="#" class="text-lg font-semibold tracking-tight text-strong flex items-center gap-2.5">
-                <img src="/AppIcon.png" alt="Pianoo" class="w-7 h-7 rounded-md object-cover">
+                <img src="/AppIcon-160.png" width="160" height="160" alt="Pianoo" class="w-7 h-7 rounded-md object-cover">
                 <span>Pianoo</span>
             </a>
 
@@ -333,6 +372,10 @@
                     <a href="/" data-lang="en" hreflang="en" aria-current="true">EN</a>
                     <a href="/de/" data-lang="de" hreflang="de">DE</a>
                 </div>
+                <!-- Theme -->
+                <button type="button" id="theme-toggle" class="icon-btn" aria-label="Switch between light and dark mode" data-i18n-attr="aria-label:theme.toggle">
+                    <i class="ph ph-moon icon-moon" aria-hidden="true"></i><i class="ph ph-sun icon-sun" aria-hidden="true"></i>
+                </button>
 
                 <a href="https://apps.apple.com/us/app/pianoo-chords-scales/id6476414349" target="_blank" rel="noopener" class="btn px-4 py-2 text-sm hidden sm:inline-flex" data-i18n="cta.short">Download</a>
 
@@ -703,7 +746,7 @@
     <section id="download" class="py-20 lg:py-28 scroll-mt-16">
         <div class="max-w-6xl mx-auto px-6">
             <div class="border border-line rounded-lg bg-panel/60 p-8 md:p-12 grid md:grid-cols-[auto_1fr_auto] gap-8 items-center reveal">
-                <img src="/AppIcon.png" alt="Pianoo" class="w-20 h-20 rounded-[1.1rem]">
+                <img src="/AppIcon-160.png" width="160" height="160" alt="Pianoo" class="w-20 h-20 rounded-[1.1rem]">
                 <div>
                     <h2 class="text-2xl md:text-3xl font-semibold tracking-tight text-strong mb-2" data-i18n="download.h2">Piano chords and scales on iPhone, iPad and Mac</h2>
                     <p class="text-muted" data-i18n="download.p">Free to download. Pianoo PRO is an optional one-time purchase.</p>
@@ -722,7 +765,7 @@
             <div class="grid md:grid-cols-4 gap-10 mb-14">
                 <div class="md:col-span-2">
                     <a href="#" class="text-lg font-semibold tracking-tight text-strong flex items-center gap-2.5 mb-3">
-                        <img src="/AppIcon.png" alt="Pianoo" class="w-7 h-7 rounded-md object-cover">
+                        <img src="/AppIcon-160.png" width="160" height="160" alt="Pianoo" class="w-7 h-7 rounded-md object-cover">
                         <span>Pianoo</span>
                     </a>
                     <p class="text-muted max-w-sm text-sm leading-relaxed" data-i18n="footer.p">Your chord, scale and progression library for iPhone, iPad and Mac.</p>
@@ -778,6 +821,16 @@
         document.querySelectorAll('.switch a').forEach(a => a.addEventListener('click', () => {
             try { localStorage.setItem('pianoo-lang', a.dataset.lang); } catch (e) {}
         }));
+
+        // Theme switch: every visit starts light, the choice lasts until the page reloads.
+        // Pictures exist per theme: /img/<name>-<en|de>.webp and /img/<name>-dark-<en|de>.webp
+        document.getElementById('theme-toggle').addEventListener('click', () => {
+            const dark = document.documentElement.classList.toggle('dark');
+            document.querySelectorAll('img[src^="/img/"]').forEach(img => {
+                img.src = img.getAttribute('src').replace(/(-dark)?-(en|de)\.webp$/, (dark ? '-dark' : '') + '-$2.webp');
+            });
+            document.querySelector('meta[name="theme-color"]').content = dark ? '#0C0C10' : '#FFFFFF';
+        });
 
         // Mobile Menu Toggle
         function toggleMenu() {
