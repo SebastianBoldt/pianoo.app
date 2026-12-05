@@ -169,9 +169,12 @@
             background: rgb(var(--strong));
             color: rgb(var(--ink));
         }
-        /* Feature pictures: one phone, zoomed in on the part that matters. --w is the phone's width,
-           --x and --y where it sits in the picture. The picture file is a slice of one screenshot. */
+        /* Feature pictures: one phone, zoomed in on the part that matters. --w is the phone's width in
+           percent of the picture (no unit), --x and --y where it sits. The picture file is a slice of
+           one screenshot. Frame and corners are sized from the phone's width (cqw), so the phone keeps
+           its shape at every page width. */
         .shot {
+            container-type: inline-size;
             position: relative;
             overflow: hidden;
             border-radius: 8px;
@@ -181,9 +184,11 @@
             position: absolute;
             left: var(--x, 6%);
             top: var(--y, 9%);
-            width: var(--w, 88%);
-            border: 5px solid #2a2a35;
-            border-radius: 2.2rem 2.2rem 0 0;
+            --frame: calc(var(--w, 88) * 0.016cqw);
+            --corner: calc(var(--w, 88) * 0.15cqw);
+            width: calc(var(--w, 88) * 1cqw);
+            border: var(--frame) solid #2a2a35;
+            border-radius: var(--corner) var(--corner) 0 0;
             overflow: hidden;
             background: #f2f2f7;
         }
@@ -214,15 +219,16 @@
             top: auto;
             bottom: var(--y, 9%);
             border-top: 0;
-            border-radius: 0 0 2.2rem 2.2rem;
+            border-radius: 0 0 var(--corner) var(--corner);
         }
         .hero-phones {
+            container-type: inline-size;
             position: relative;
             aspect-ratio: 11 / 10;
             filter: drop-shadow(0 28px 40px var(--shot-shadow));
         }
         .hero-phones .phone {
-            border-radius: 2.6rem;
+            border-radius: var(--corner);
         }
 
         /* Sections fade in once */
@@ -365,9 +371,9 @@
 
             <div class="lg:col-span-6 reveal">
                 <div class="hero-phones w-full max-w-[540px] mx-auto">
-                    <div class="phone top" style="--x: 0%; --y: 6%; --w: 44%"><img src="/img/hero-chords-en.webp" alt="Piano chord library in Pianoo: C, C minor and C diminished with their keys lit" data-i18n-attr="alt:alt.heroChords" width="600" height="1304" fetchpriority="high"></div>
-                    <div class="phone top" style="--x: 27%; --y: 3%; --w: 44%"><img src="/img/hero-progressions-en.webp" alt="Pop chord progressions in Pianoo with chords and Roman numerals" data-i18n-attr="alt:alt.heroProgressions" width="600" height="1304" fetchpriority="high"></div>
-                    <div class="phone top" style="--x: 54%; --y: 0%; --w: 46%"><img src="/img/hero-scale-en.webp" alt="The C minor scale in Pianoo on the staff and on the piano keyboard" data-i18n-attr="alt:alt.heroScale" width="600" height="1304" fetchpriority="high"></div>
+                    <div class="phone top" style="--x: 0%; --y: 6%; --w: 44"><img src="/img/hero-chords-en.webp" alt="Piano chord library in Pianoo: C, C minor and C diminished with their keys lit" data-i18n-attr="alt:alt.heroChords" width="600" height="1304" fetchpriority="high"></div>
+                    <div class="phone top" style="--x: 27%; --y: 3%; --w: 44"><img src="/img/hero-progressions-en.webp" alt="Pop chord progressions in Pianoo with chords and Roman numerals" data-i18n-attr="alt:alt.heroProgressions" width="600" height="1304" fetchpriority="high"></div>
+                    <div class="phone top" style="--x: 54%; --y: 0%; --w: 46"><img src="/img/hero-scale-en.webp" alt="The C minor scale in Pianoo on the staff and on the piano keyboard" data-i18n-attr="alt:alt.heroScale" width="600" height="1304" fetchpriority="high"></div>
                 </div>
             </div>
         </div>
