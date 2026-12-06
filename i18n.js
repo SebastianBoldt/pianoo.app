@@ -76,7 +76,7 @@ const I18N = { tables: { DE: {
     "more.7.t": "Spielbare Klaviatur",
     "more.7.p": "Spiel die Klaviatur auf jeder Detailseite, auch mit mehreren Fingern. Wisch über die Tasten, um sie nacheinander anzuspielen.",
     "more.8.t": "Favoriten",
-    "more.8.p": "Markiere Akkorde, Tonleitern und Akkordfolgen, um sie wiederzufinden.",
+    "more.8.p": "Markiere Akkorde, Tonleitern und Akkordfolgen als Favoriten.",
     "more.9.t": "Sammlungen",
     "more.9.p": "Eigene Listen für einen Song, eine Unterrichtsstunde oder die Probe.",
     "more.10.t": "iCloud-Sync",
