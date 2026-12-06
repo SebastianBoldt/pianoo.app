@@ -74,7 +74,7 @@ const I18N = { tables: { DE: {
     "more.6.t": "Loop und Tempo",
     "more.6.p": "Tonleitern und Akkordfolgen in der Schleife, von 10 bis 350 BPM.",
     "more.7.t": "Spielbare Klaviatur",
-    "more.7.p": "Mit mehreren Fingern auf jeder Detailseite. Ein Finger, der über die Tasten gleitet, spielt sie.",
+    "more.7.p": "Spiel die Klaviatur auf jeder Detailseite, auch mit mehreren Fingern. Wisch über die Tasten, um sie nacheinander anzuspielen.",
     "more.8.t": "Favoriten",
     "more.8.p": "Markiere Akkorde, Tonleitern und Akkordfolgen, um sie wiederzufinden.",
     "more.9.t": "Sammlungen",
