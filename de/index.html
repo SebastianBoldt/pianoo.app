@@ -147,16 +147,6 @@
             background: linear-gradient(#4d4d4d, #1a1a1a);
         }
         .keys .on { background: linear-gradient(to bottom right, rgb(var(--violet)), rgb(var(--brand))); }
-        .key-labels {
-            position: relative;
-            height: 1rem;
-        }
-        .key-labels span {
-            position: absolute;
-            top: 0;
-            transform: translateX(-50%);
-        }
-
         /* Nav gets a surface once the page scrolls */
         .nav-solid {
             background: rgb(var(--ink) / 0.9);
@@ -459,7 +449,6 @@
             <!-- Two octaves from C, Cmaj9 lit: C E G B D -->
             <div class="max-w-6xl mx-auto px-6 pb-4" aria-hidden="true">
                 <div class="keys" id="keys"></div>
-                <div class="key-labels font-mono text-[10px] text-dim mt-1.5" id="key-labels"></div>
             </div>
         </div>
     </header>
@@ -792,8 +781,6 @@
         // Keyboard ruler: 14 white keys (two octaves from C), black keys on top, Cmaj9 lit (C E G B D)
         (() => {
             const keys = document.getElementById('keys');
-            const labels = document.getElementById('key-labels');
-            const names = ['C', 'D', 'E', 'F', 'G', 'A', 'B'];
             const litWhite = new Set([0, 2, 4, 6, 8]);   // C E G B D
             let html = '';
             for (let i = 0; i < 14; i++) html += `<i class="${litWhite.has(i) ? 'w on' : 'w'}"></i>`;
@@ -801,11 +788,6 @@
                 for (const after of [0, 1, 3, 4, 5]) html += `<i class="b" style="left: ${((o * 7 + after + 1) / 14 * 100).toFixed(4)}%"></i>`;
             }
             keys.innerHTML = html;
-            labels.innerHTML = Array.from({ length: 14 }, (_, i) => {
-                const name = names[i % 7] + (i % 7 === 0 ? (3 + Math.floor(i / 7)) : '');
-                const cls = litWhite.has(i) ? 'text-brand' : '';
-                return `<span class="${cls}" style="left: ${((i + 0.5) / 14 * 100).toFixed(4)}%">${name}</span>`;
-            }).join('');
         })();
 
 
