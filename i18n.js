@@ -106,6 +106,7 @@ const I18N = { tables: { DE: {
     "download.h2": "Klavier-Akkorde und Tonleitern auf iPhone, iPad und Mac",
     "download.p": "Kostenlos laden. Pianoo PRO ist ein optionaler, einmaliger Kauf.",
     "footer.p": "Deine Bibliothek für Akkorde, Tonleitern und Akkordfolgen auf iPhone, iPad und Mac.",
+    "footer.accessibility": "Bedienungshilfen",
     "footer.legal": "Rechtliches",
     "footer.imprint": "Impressum",
     "footer.terms": "Nutzungsbedingungen",

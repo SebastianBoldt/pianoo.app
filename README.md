@@ -12,6 +12,8 @@ https://pianoo.app
 
 Run it after every change to `index.html` or `i18n.js` and commit both pages.
 
+`accessibility.html` (English) and `de/accessibility.html` (German) are written by hand, like `terms.html`. They describe what the app supports (source: `FEATURES.md` and `Changelog.md` in the app repo) and are the Accessibility URL in App Store Connect. Change both together.
+
 ## Build
 
 The pages load one prebuilt stylesheet, `site.css`, instead of Tailwind's browser script. After changing class names in `index.html`, `terms.html` or `i18n.js`, rebuild and commit the results:
