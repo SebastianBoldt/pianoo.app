@@ -5,7 +5,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/"/>
         <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/"/>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -14,13 +14,13 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/"/>
         <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/"/>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-06</lastmod>
         <changefreq>monthly</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
         <loc>https://pianoo.app/terms.html</loc>
-        <lastmod>2026-12-05</lastmod>
+        <lastmod>2026-12-09</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>
