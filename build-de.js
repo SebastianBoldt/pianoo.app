@@ -75,7 +75,7 @@ swap('"description": "Free with optional one-time PRO upgrade"', `"description":
 swap('"url": "https://pianoo.app/",\n        "installUrl"', '"url": "https://pianoo.app/de/",\n        "installUrl"');
 
 // German accessibility page
-swap('href="/accessibility.html"', 'href="/de/accessibility.html"');
+html = html.replace(/href="\/accessibility\.html"/g, 'href="/de/accessibility.html"');
 
 // German link preview image (og:image, twitter:image, structured data)
 html = html.replace(/pianoo-og\.png/g, 'pianoo-og-de.png');

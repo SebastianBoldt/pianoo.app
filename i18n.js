@@ -87,6 +87,8 @@ const I18N = { tables: { DE: {
     "more.12.p": "Eine App, deren Layout sich jeder Bildschirmgröße anpasst.",
     "more.13.t": "Bedienungshilfen",
     "more.13.p": "VoiceOver-Beschriftungen für Knöpfe, Tasten und Noten, dazu Dynamic Type.",
+    "more.13.link": "Mehr erfahren",
+    "more.13.linkLabel": "Mehr über die Bedienungshilfen in Pianoo erfahren",
     "more.14.t": "Deutsch und Englisch",
     "more.14.p": "Die ganze App in beiden Sprachen.",
     "more.15.t": "Privat",
