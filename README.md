@@ -14,6 +14,18 @@ Run it after every change to `index.html` or `i18n.js` and commit both pages.
 
 `accessibility.html` (English) and `de/accessibility.html` (German) are written by hand, like `terms.html`. They describe what the app supports (source: `FEATURES.md` and `Changelog.md` in the app repo) and are the Accessibility URL in App Store Connect. Change both together.
 
+## Reference pages
+
+`build-reference.js` writes the reference pages and their entries in `sitemap.xml` (between the `reference:start` and `reference:end` markers):
+
+- chords: `piano-chords/` and `de/klavier-akkorde/`, an overview and one page per major and minor chord
+- scales: `piano-scales/` and `de/klavier-tonleitern/`, an overview and one page per major, natural, harmonic and melodic minor scale
+- chord progressions: `chord-progressions/` and `de/akkordfolgen/`, one page with the pop and rock progressions
+
+They cover what is free in the app. Notes, inversions, fingerings and progressions are in the script and follow the app repo (the files are named at the top of the script); when the app changes them, change the script. Do not edit the generated pages by hand. Their styles are in `chords.css`. After a change to their content, set `LASTMOD` in the script.
+
+    node build-reference.js
+
 ## Build
 
 The pages load one prebuilt stylesheet, `site.css`, instead of Tailwind's browser script. After changing class names in `index.html`, `terms.html` or `i18n.js`, rebuild and commit the results:
@@ -21,7 +33,7 @@ The pages load one prebuilt stylesheet, `site.css`, instead of Tailwind's browse
     npm install
     npm run build
 
-`npm run build` runs `build:css` (Tailwind into `site.css`, configured in `tailwind.config.js`) and `build:de` (`de/index.html`). Preview with `npm run dev` on http://localhost:4323.
+`npm run build` runs `build:reference` (the reference pages), `build:css` (Tailwind into `site.css`, configured in `tailwind.config.js`) and `build:de` (`de/index.html`). Preview with `npm run dev` on http://localhost:4323.
 
 ## Pictures
 

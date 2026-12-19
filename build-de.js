@@ -74,6 +74,11 @@ json('featureList', DE['meta.featureList']);
 swap('"description": "Free with optional one-time PRO upgrade"', `"description": ${JSON.stringify(DE['meta.offer'])}`);
 swap('"url": "https://pianoo.app/",\n        "installUrl"', '"url": "https://pianoo.app/de/",\n        "installUrl"');
 
+// German reference pages
+swap('href="/piano-chords/"', 'href="/de/klavier-akkorde/"');
+swap('href="/piano-scales/"', 'href="/de/klavier-tonleitern/"');
+swap('href="/chord-progressions/"', 'href="/de/akkordfolgen/"');
+
 // German accessibility page
 html = html.replace(/href="\/accessibility\.html"/g, 'href="/de/accessibility.html"');
 

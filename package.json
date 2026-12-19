@@ -8,7 +8,8 @@
     "start": "npm run dev",
     "build:css": "tailwindcss -i tailwind.css -o site.css --minify",
     "build:de": "node build-de.js",
-    "build": "npm run build:css && npm run build:de"
+    "build:reference": "node build-reference.js",
+    "build": "npm run build:reference && npm run build:css && npm run build:de"
   },
   "devDependencies": {
     "tailwindcss": "^3.4.19"

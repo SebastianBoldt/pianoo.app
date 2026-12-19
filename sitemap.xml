@@ -5,7 +5,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/"/>
         <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/"/>
-        <lastmod>2026-12-09</lastmod>
+        <lastmod>2026-12-19</lastmod>
         <changefreq>monthly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -14,13 +14,13 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/"/>
         <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/"/>
-        <lastmod>2026-12-09</lastmod>
+        <lastmod>2026-12-19</lastmod>
         <changefreq>monthly</changefreq>
         <priority>1.0</priority>
     </url>
     <url>
         <loc>https://pianoo.app/terms.html</loc>
-        <lastmod>2026-12-09</lastmod>
+        <lastmod>2026-12-19</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>
@@ -29,7 +29,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/accessibility.html"/>
         <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/accessibility.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/accessibility.html"/>
-        <lastmod>2026-12-09</lastmod>
+        <lastmod>2026-12-19</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
@@ -38,8 +38,1060 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/accessibility.html"/>
         <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/accessibility.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/accessibility.html"/>
-        <lastmod>2026-12-09</lastmod>
+        <lastmod>2026-12-19</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
+    <!-- reference:start (written by build-reference.js) -->
+    <url>
+        <loc>https://pianoo.app/piano-chords/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/c-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/c-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/c-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/c-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/c-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/c-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/c-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/c-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/d-flat-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/d-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/des-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/d-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/des-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/d-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/des-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/d-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/d-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/d-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/d-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/d-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/d-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/d-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/d-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/d-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/e-flat-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/e-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/es-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/e-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/es-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/e-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/es-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/e-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/e-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/e-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/e-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/e-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/e-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/e-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/e-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/e-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/f-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/f-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/f-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/f-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/f-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/f-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/f-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/f-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/f-sharp-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/f-sharp-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/fis-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/f-sharp-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/fis-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/f-sharp-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/fis-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/f-sharp-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/g-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/g-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/g-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/g-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/g-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/g-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/g-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/g-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/a-flat-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/a-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/as-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/a-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/as-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/a-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/as-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/a-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/a-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/a-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/a-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/a-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/a-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/a-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/a-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/a-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/b-flat-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/b-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/b-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/b-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/b-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/b-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/b-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/b-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/b-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/b-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/h-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/b-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/h-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/b-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/h-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/b-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/c-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/c-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/c-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/c-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/c-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/c-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/c-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/c-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/c-sharp-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/c-sharp-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/cis-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/c-sharp-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/cis-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/c-sharp-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/cis-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/c-sharp-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/d-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/d-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/d-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/d-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/d-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/d-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/d-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/d-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/e-flat-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/e-flat-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/es-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/e-flat-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/es-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/e-flat-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/es-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/e-flat-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/e-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/e-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/e-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/e-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/e-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/e-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/e-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/e-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/f-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/f-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/f-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/f-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/f-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/f-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/f-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/f-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/f-sharp-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/f-sharp-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/fis-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/f-sharp-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/fis-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/f-sharp-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/fis-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/f-sharp-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/g-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/g-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/g-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/g-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/g-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/g-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/g-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/g-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/g-sharp-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/g-sharp-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/gis-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/g-sharp-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/gis-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/g-sharp-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/gis-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/g-sharp-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/a-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/a-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/a-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/a-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/a-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/a-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/a-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/a-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/b-flat-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/b-flat-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/b-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/b-flat-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/b-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/b-flat-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/b-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/b-flat-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-chords/b-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/b-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/h-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/b-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-akkorde/h-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-chords/b-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-akkorde/h-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-chords/b-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/c-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/c-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/c-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/c-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/c-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/c-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/c-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/c-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/d-flat-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/d-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/des-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/d-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/des-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/d-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/des-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/d-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/d-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/d-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/d-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/d-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/d-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/d-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/d-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/d-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/e-flat-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/es-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/es-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/es-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/e-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/e-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/e-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/e-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/f-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/f-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/f-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/f-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/f-sharp-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-sharp-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/fis-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-sharp-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/fis-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-sharp-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/fis-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-sharp-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/g-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/g-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/g-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/g-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/g-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/g-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/g-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/g-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/a-flat-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/a-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/as-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/a-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/as-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/a-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/as-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/a-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/a-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/a-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/a-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/a-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/a-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/a-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/a-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/a-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/b-flat-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/b-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/b-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-flat-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/b-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-flat-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/b-major/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/h-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/h-dur/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-major/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/h-dur/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-major/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/c-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/c-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/c-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/c-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/c-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/c-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/c-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/c-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/c-sharp-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/c-sharp-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/cis-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/c-sharp-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/cis-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/c-sharp-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/cis-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/c-sharp-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/d-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/d-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/d-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/d-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/d-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/d-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/d-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/d-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/e-flat-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-flat-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/es-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-flat-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/es-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-flat-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/es-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-flat-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/e-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/e-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/e-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/e-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/f-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/f-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/f-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/f-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/f-sharp-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-sharp-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/fis-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-sharp-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/fis-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-sharp-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/fis-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-sharp-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/g-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/g-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/g-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/g-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/g-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/g-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/g-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/g-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/g-sharp-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/g-sharp-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/gis-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/g-sharp-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/gis-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/g-sharp-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/gis-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/g-sharp-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/a-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/a-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/a-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/a-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/a-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/a-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/a-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/a-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/b-flat-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-flat-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/b-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-flat-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/b-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-flat-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/b-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-flat-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/b-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/h-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/h-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/h-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/c-harmonic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/c-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/c-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/c-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/c-harmonisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/c-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/c-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/c-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/c-sharp-harmonic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/c-sharp-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/cis-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/c-sharp-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/cis-harmonisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/c-sharp-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/cis-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/c-sharp-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/d-harmonic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/d-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/d-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/d-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/d-harmonisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/d-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/d-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/d-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/e-flat-harmonic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-flat-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/es-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-flat-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/es-harmonisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-flat-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/es-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-flat-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/e-harmonic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/e-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/e-harmonisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/e-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/f-harmonic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/f-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/f-harmonisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/f-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/f-sharp-harmonic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-sharp-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/fis-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-sharp-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/fis-harmonisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-sharp-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/fis-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-sharp-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/g-harmonic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/g-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/g-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/g-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/g-harmonisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/g-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/g-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/g-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/g-sharp-harmonic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/g-sharp-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/gis-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/g-sharp-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/gis-harmonisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/g-sharp-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/gis-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/g-sharp-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/a-harmonic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/a-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/a-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/a-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/a-harmonisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/a-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/a-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/a-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/b-flat-harmonic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-flat-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/b-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-flat-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/b-harmonisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-flat-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/b-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-flat-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/b-harmonic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/h-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/h-harmonisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-harmonic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/h-harmonisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-harmonic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/c-melodic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/c-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/c-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/c-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/c-melodisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/c-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/c-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/c-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/c-sharp-melodic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/c-sharp-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/cis-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/c-sharp-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/cis-melodisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/c-sharp-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/cis-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/c-sharp-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/d-melodic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/d-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/d-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/d-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/d-melodisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/d-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/d-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/d-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/e-flat-melodic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-flat-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/es-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-flat-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/es-melodisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-flat-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/es-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-flat-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/e-melodic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/e-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/e-melodisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/e-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/e-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/e-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/f-melodic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/f-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/f-melodisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/f-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/f-sharp-melodic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-sharp-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/fis-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-sharp-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/fis-melodisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/f-sharp-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/fis-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/f-sharp-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/g-melodic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/g-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/g-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/g-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/g-melodisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/g-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/g-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/g-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/g-sharp-melodic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/g-sharp-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/gis-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/g-sharp-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/gis-melodisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/g-sharp-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/gis-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/g-sharp-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/a-melodic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/a-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/a-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/a-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/a-melodisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/a-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/a-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/a-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/b-flat-melodic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-flat-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/b-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-flat-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/b-melodisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-flat-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/b-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-flat-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/piano-scales/b-melodic-minor/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/h-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/klavier-tonleitern/h-melodisch-moll/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/piano-scales/b-melodic-minor/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/klavier-tonleitern/h-melodisch-moll/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/piano-scales/b-melodic-minor/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/chord-progressions/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/chord-progressions/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/akkordfolgen/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/chord-progressions/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
+        <loc>https://pianoo.app/de/akkordfolgen/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pianoo.app/chord-progressions/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://pianoo.app/de/akkordfolgen/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://pianoo.app/chord-progressions/"/>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <!-- reference:end -->
 </urlset>

@@ -1,0 +1,176 @@
+/* Reference pages: chords, scales, progressions (build-reference.js). Tokens and shared pieces as on the other pages. */
+/* Same colour tokens as the landing page */
+:root {
+    --ink: 255 255 255;
+    --panel: 246 246 250;
+    --strong: 27 27 36;
+    --text: 42 42 53;
+    --muted: 92 92 108;
+    --dim: 112 112 128;
+    --brand: 87 83 213;
+    --line: rgba(27, 27, 36, 0.12);
+    --line-strong: rgba(27, 27, 36, 0.24);
+    --motif: rgba(27, 27, 36, 0.07);
+}
+body { font-feature-settings: "ss01", "tnum"; }
+.lbl {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.6875rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgb(var(--dim));
+}
+
+.motif {
+    background-color: var(--motif);
+    -webkit-mask-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='96'%3E%3Cg fill='%23000'%3E%3Crect y='16' width='8' height='1'/%3E%3Crect y='26' width='8' height='1'/%3E%3Crect y='36' width='8' height='1'/%3E%3Crect y='46' width='8' height='1'/%3E%3Crect y='56' width='8' height='1'/%3E%3C/g%3E%3C/svg%3E"),
+        linear-gradient(to bottom, black 0%, black 55%, transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='96'%3E%3Cg fill='%23000'%3E%3Crect y='16' width='8' height='1'/%3E%3Crect y='26' width='8' height='1'/%3E%3Crect y='36' width='8' height='1'/%3E%3Crect y='46' width='8' height='1'/%3E%3Crect y='56' width='8' height='1'/%3E%3C/g%3E%3C/svg%3E"),
+        linear-gradient(to bottom, black 0%, black 55%, transparent 100%);
+    mask-composite: intersect;
+}
+.nav-solid {
+    background: rgb(var(--ink) / 0.9);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+}
+a:focus-visible, button:focus-visible {
+    outline: 2px solid rgb(var(--brand));
+    outline-offset: 3px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    background: rgb(var(--brand));
+    color: #fff;
+    font-weight: 500;
+    transition: filter 0.15s ease;
+}
+.btn:hover { filter: brightness(1.12); }
+.link {
+    color: rgb(var(--brand));
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* Keyboard: two octaves, lit keys carry their note name */
+:root { --violet: 174 82 222; }
+.keys {
+    position: relative;
+    display: flex;
+    height: 132px;
+    max-width: 560px;
+    border: 1px solid rgb(128 128 128);
+    border-radius: 12px;
+    overflow: hidden;
+    background: rgb(184 184 184);
+}
+.keys i {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    border: solid rgb(51 51 51 / 0.8);
+    border-width: 0 0.5px 0.5px;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 3px 3px rgb(0 0 0 / 0.2);
+    font-style: normal;
+}
+.keys .w { flex: 1; background: linear-gradient(#fff, #ccc); }
+.keys .b {
+    position: absolute;
+    top: 0;
+    width: calc(100% / 14 * 26 / 30);
+    height: 60%;
+    transform: translateX(-50%);
+    background: linear-gradient(#4d4d4d, #1a1a1a);
+}
+.keys .on { background: linear-gradient(to bottom right, rgb(var(--violet)), rgb(var(--brand))); }
+.keys b {
+    padding-bottom: 7px;
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #fff;
+}
+.keys .b b { font-size: 0.625rem; padding-bottom: 5px; letter-spacing: -0.04em; }
+.keys-sm { height: 64px; border-radius: 8px; }
+.keys-sm i { border-radius: 0 0 5px 5px; }
+
+.chord-card {
+    display: block;
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    transition: border-color 0.15s ease;
+}
+.chord-card:hover { border-color: rgb(var(--brand)); }
+
+table.notes { margin-top: 1.5rem; width: 100%; max-width: 560px; font-size: 0.9375rem; border-collapse: collapse; }
+table.notes th, table.notes td { padding: 0.6rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: baseline; }
+table.notes th { width: 3.5rem; font-weight: 600; color: rgb(var(--strong)); }
+table.notes td:last-child { color: rgb(var(--muted)); font-size: 0.875rem; text-align: right; }
+
+.pos + .pos { margin-top: 2.5rem; padding-top: 2.5rem; border-top: 1px solid var(--line); }
+.fingers { display: flex; gap: 2.5rem; margin-top: 1rem; }
+.fingers dt {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.6875rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgb(var(--dim));
+}
+.fingers dd { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 1.125rem; color: rgb(var(--strong)); }
+
+.prose-block p { max-width: 46rem; margin-bottom: 1rem; line-height: 1.7; }
+
+/* App box: what the app adds */
+.app-box {
+    padding: 2rem;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: rgb(var(--panel) / 0.6);
+}
+@media (min-width: 768px) { .app-box { padding: 2.5rem; } }
+.app-more { display: grid; gap: 0.6rem 2.5rem; font-size: 0.9375rem; line-height: 1.55; }
+@media (min-width: 768px) { .app-more { grid-template-columns: 1fr 1fr; } }
+.app-more li { position: relative; padding-left: 1.4rem; }
+.app-more li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.55em;
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 2px;
+    background: linear-gradient(to bottom right, rgb(var(--violet)), rgb(var(--brand)));
+}
+
+/* Chord progressions */
+.prog { padding: 1.25rem; border: 1px solid var(--line); border-radius: 10px; }
+.prog-chords { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.9rem; }
+.prog-chords a {
+    min-width: 2.75rem;
+    padding: 0.35rem 0.6rem;
+    border: 1px solid var(--line-strong);
+    border-radius: 6px;
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    text-align: center;
+    color: rgb(var(--strong));
+}
+.prog-chords a:hover { border-color: rgb(var(--brand)); color: rgb(var(--brand)); }
+.prog-chords span { margin-left: 0.4rem; }
+.prog details { margin-top: 0.9rem; font-size: 0.875rem; }
+.prog summary { cursor: pointer; color: rgb(var(--brand)); }
+.prog table.notes { margin-top: 0.75rem; font-size: 0.875rem; }
+.prog table.notes th { width: auto; padding-right: 1rem; font-weight: 500; white-space: nowrap; }
+.prog table.notes thead th { font-weight: 400; color: rgb(var(--dim)); }
+.prog table.notes td:last-child { text-align: left; font-family: "IBM Plex Mono", ui-monospace, monospace; color: rgb(var(--text)); }
