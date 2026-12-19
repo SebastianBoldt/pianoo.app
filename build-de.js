@@ -75,9 +75,9 @@ swap('"description": "Free with optional one-time PRO upgrade"', `"description":
 swap('"url": "https://pianoo.app/",\n        "installUrl"', '"url": "https://pianoo.app/de/",\n        "installUrl"');
 
 // German reference pages
-swap('href="/piano-chords/"', 'href="/de/klavier-akkorde/"');
-swap('href="/piano-scales/"', 'href="/de/klavier-tonleitern/"');
-swap('href="/chord-progressions/"', 'href="/de/akkordfolgen/"');
+html = html.replace(/href="\/piano-chords\/"/g, 'href="/de/klavier-akkorde/"');
+html = html.replace(/href="\/piano-scales\/"/g, 'href="/de/klavier-tonleitern/"');
+html = html.replace(/href="\/chord-progressions\/"/g, 'href="/de/akkordfolgen/"');
 
 // German accessibility page
 html = html.replace(/href="\/accessibility\.html"/g, 'href="/de/accessibility.html"');
