@@ -1026,7 +1026,7 @@
             </ul>
         </section>
 
-        <section class="app-box mt-16">
+        <section id="app" class="app-box mt-16 scroll-mt-24">
             <div class="flex items-center gap-5">
                 <img src="/AppIcon-160.png" width="160" height="160" alt="" class="w-16 h-16 rounded-2xl shrink-0">
                 <div>
@@ -1089,5 +1089,17 @@
         </div>
     </footer>
 </main>
+<!-- App bar, always in view -->
+<aside class="app-bar" aria-label="Pianoo">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center gap-3 sm:gap-4">
+        <img src="/AppIcon-160.png" width="160" height="160" alt="" class="w-10 h-10 rounded-xl shrink-0">
+        <p class="flex-1 min-w-0 text-sm leading-snug">
+            <span class="font-semibold text-strong">Pianoo</span>
+            <span class="hidden sm:inline text-muted"> · Jeden Akkord, jede Tonleiter und jede Akkordfolge hören und spielen.</span>
+            <a href="#app" class="block text-xs text-brand underline underline-offset-2">Was die App mehr kann</a>
+        </p>
+        <a href="https://apps.apple.com/de/app/pianoo-chords-scales/id6476414349" class="btn px-4 py-2.5 text-sm whitespace-nowrap">Im App Store laden</a>
+    </div>
+</aside>
 </body>
 </html>

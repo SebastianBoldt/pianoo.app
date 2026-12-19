@@ -135,6 +135,7 @@ const T = {
         ctaH2: c => `Hear and play ${c.en.name} in Pianoo`,
         ctaP: 'This page shows the basics. Pianoo is the whole library on your iPhone, iPad and Mac: every chord, scale and chord progression, to see, hear and play.',
         ctaNote: 'Free to download. Major and minor chords, the major and minor scales and the pop and rock progressions are free; Pianoo PRO is an optional one-time purchase.',
+        barText: 'Hear and play every chord, scale and progression.', barMore: 'What the app adds',
         ctaMoreH3: 'What the app adds to these pages',
         ctaMore: [
             'Piano sound: hear every chord, scale and progression, with loop and tempo',
@@ -222,6 +223,7 @@ const T = {
         ctaH2: c => `${c.de.name} in Pianoo hören und spielen`,
         ctaP: 'Diese Seite zeigt die Grundlagen. Pianoo ist die ganze Bibliothek auf iPhone, iPad und Mac: jeder Akkord, jede Tonleiter und jede Akkordfolge zum Ansehen, Anhören und Spielen.',
         ctaNote: 'Kostenlos laden. Dur- und Moll-Akkorde, die Dur- und Moll-Tonleitern und die Pop- und Rock-Akkordfolgen sind kostenlos; Pianoo PRO ist ein optionaler, einmaliger Kauf.',
+        barText: 'Jeden Akkord, jede Tonleiter und jede Akkordfolge hören und spielen.', barMore: 'Was die App mehr kann',
         ctaMoreH3: 'Was die App über diese Seiten hinaus kann',
         ctaMore: [
             'Klavierklang: jeden Akkord, jede Tonleiter und jede Akkordfolge anhören, mit Loop und Tempo',
@@ -378,7 +380,7 @@ const header = (label, h1, lead, crumbs) => `
 `;
 
 const cta = (t, h2) => `
-        <section class="app-box mt-16">
+        <section id="app" class="app-box mt-16 scroll-mt-24">
             <div class="flex items-center gap-5">
                 <img src="/AppIcon-160.png" width="160" height="160" alt="" class="w-16 h-16 rounded-2xl shrink-0">
                 <div>
@@ -436,6 +438,18 @@ const footer = t => `
         </div>
     </footer>
 </main>
+<!-- App bar, always in view -->
+<aside class="app-bar" aria-label="Pianoo">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center gap-3 sm:gap-4">
+        <img src="/AppIcon-160.png" width="160" height="160" alt="" class="w-10 h-10 rounded-xl shrink-0">
+        <p class="flex-1 min-w-0 text-sm leading-snug">
+            <span class="font-semibold text-strong">Pianoo</span>
+            <span class="hidden sm:inline text-muted"> · ${t.barText}</span>
+            <a href="#app" class="block text-xs text-brand underline underline-offset-2">${t.barMore}</a>
+        </p>
+        <a href="https://apps.apple.com/${t.store}/app/pianoo-chords-scales/id${APP_ID}" class="btn px-4 py-2.5 text-sm whitespace-nowrap">${t.cta}</a>
+    </div>
+</aside>
 </body>
 </html>
 `;

@@ -174,3 +174,18 @@ table.notes td:last-child { color: rgb(var(--muted)); font-size: 0.875rem; text-
 .prog table.notes th { width: auto; padding-right: 1rem; font-weight: 500; white-space: nowrap; }
 .prog table.notes thead th { font-weight: 400; color: rgb(var(--dim)); }
 .prog table.notes td:last-child { text-align: left; font-family: "IBM Plex Mono", ui-monospace, monospace; color: rgb(var(--text)); }
+
+/* App bar: stays at the bottom of the window */
+.app-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    padding: 0.7rem 0 calc(0.7rem + env(safe-area-inset-bottom));
+    background: rgb(var(--ink) / 0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid var(--line);
+}
+body { padding-bottom: 5rem; }
