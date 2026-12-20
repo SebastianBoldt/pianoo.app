@@ -392,13 +392,18 @@
         <div class="absolute inset-0 staff-paper pointer-events-none" aria-hidden="true"></div>
 
         <div class="max-w-6xl mx-auto px-6 relative grid lg:grid-cols-12 gap-12 items-center pb-16 lg:pb-20">
-            <div class="lg:col-span-6 reveal">
+            <!-- Text. On phones the column dissolves (display: contents) so the screens can sit
+                 between the headline and the description: headline, screens, description. -->
+            <div class="max-lg:contents lg:col-span-6 reveal">
+                <div class="max-lg:order-1">
                 <p class="font-mono text-xs uppercase tracking-[0.18em] text-muted mb-6 flex items-center gap-3">
                     <span class="inline-block w-2 h-2 rounded-full bg-brand shrink-0"></span>
                     <span data-i18n="hero.badge">Akkord-Bibliothek · Für iPhone, iPad und Mac</span>
                 </p>
                 <p class="text-brand font-semibold text-lg mb-3" data-i18n="hero.claim">Sofort zur Hand.</p>
-                <h1 class="text-4xl sm:text-5xl lg:text-[3.5rem] font-semibold tracking-tight text-strong leading-[1.08] mb-6" data-i18n="hero.h1">Klavier-Akkorde, Tonleitern und Akkordfolgen.</h1>
+                <h1 class="text-4xl sm:text-5xl lg:text-[3.5rem] font-semibold tracking-tight text-strong leading-[1.08] lg:mb-6" data-i18n="hero.h1">Klavier-Akkorde, Tonleitern und Akkordfolgen.</h1>
+                </div>
+                <div class="max-lg:order-3">
                 <p class="text-lg text-muted mb-8 max-w-xl leading-relaxed" data-i18n="hero.p">Schlag jeden Klavier-Akkord nach, lerne Tonleitern mit Fingersatz und probiere Akkordfolgen in jeder Tonart: auf der Klaviatur, in Noten und mit echtem Klavierklang. Für alle, die Klavier lernen, Songs schreiben oder produzieren.</p>
                 <div class="flex flex-col sm:flex-row sm:items-center gap-5">
                     <a href="https://apps.apple.com/de/app/pianoo-chords-scales/id6476414349" target="_blank" rel="noopener" class="btn px-6 py-3.5">
@@ -415,9 +420,10 @@
                 <p class="mt-4 text-sm text-dim">
                     <span data-i18n="hero.dev">Entwickelt von</span> <a href="https://sebastianboldt.io" class="text-muted hover:text-strong underline underline-offset-4 decoration-line">Sebastian Boldt</a>
                 </p>
+                </div>
             </div>
 
-            <div class="lg:col-span-6 reveal">
+            <div class="max-lg:order-2 max-lg:w-full lg:col-span-6 reveal">
                 <div class="hero-phones w-full max-w-[540px] mx-auto">
                     <div class="phone top" style="--x: 0%; --y: 6%; --w: 44"><img src="/img/hero-chords-de.webp" alt="Akkord-Bibliothek in Pianoo: C, c-Moll und C vermindert mit ihren Tasten auf der Klaviatur" data-i18n-attr="alt:alt.heroChords" width="600" height="1304" fetchpriority="high"></div>
                     <div class="phone top" style="--x: 28%; --y: 3%; --w: 44"><img src="/img/hero-progressions-de.webp" alt="Pop-Akkordfolgen in Pianoo mit Akkorden und römischen Ziffern" data-i18n-attr="alt:alt.heroProgressions" width="600" height="1304" fetchpriority="high"></div>

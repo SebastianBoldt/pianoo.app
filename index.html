@@ -391,13 +391,18 @@
         <div class="absolute inset-0 staff-paper pointer-events-none" aria-hidden="true"></div>
 
         <div class="max-w-6xl mx-auto px-6 relative grid lg:grid-cols-12 gap-12 items-center pb-16 lg:pb-20">
-            <div class="lg:col-span-6 reveal">
+            <!-- Text. On phones the column dissolves (display: contents) so the screens can sit
+                 between the headline and the description: headline, screens, description. -->
+            <div class="max-lg:contents lg:col-span-6 reveal">
+                <div class="max-lg:order-1">
                 <p class="font-mono text-xs uppercase tracking-[0.18em] text-muted mb-6 flex items-center gap-3">
                     <span class="inline-block w-2 h-2 rounded-full bg-brand shrink-0"></span>
                     <span data-i18n="hero.badge">Chord library · Now on iPhone, iPad and Mac</span>
                 </p>
                 <p class="text-brand font-semibold text-lg mb-3" data-i18n="hero.claim">Instantly at your fingertips.</p>
-                <h1 class="text-4xl sm:text-5xl lg:text-[3.5rem] font-semibold tracking-tight text-strong leading-[1.08] mb-6" data-i18n="hero.h1">Piano chords, scales and chord progressions.</h1>
+                <h1 class="text-4xl sm:text-5xl lg:text-[3.5rem] font-semibold tracking-tight text-strong leading-[1.08] lg:mb-6" data-i18n="hero.h1">Piano chords, scales and chord progressions.</h1>
+                </div>
+                <div class="max-lg:order-3">
                 <p class="text-lg text-muted mb-8 max-w-xl leading-relaxed" data-i18n="hero.p">Look up any piano chord, learn scales with their fingering and try chord progressions in every key, on the keyboard, in sheet music and played on a real piano sound. For piano learners, songwriters and producers.</p>
                 <div class="flex flex-col sm:flex-row sm:items-center gap-5">
                     <a href="https://apps.apple.com/us/app/pianoo-chords-scales/id6476414349" target="_blank" rel="noopener" class="btn px-6 py-3.5">
@@ -414,9 +419,10 @@
                 <p class="mt-4 text-sm text-dim">
                     <span data-i18n="hero.dev">Developed by</span> <a href="https://sebastianboldt.io" class="text-muted hover:text-strong underline underline-offset-4 decoration-line">Sebastian Boldt</a>
                 </p>
+                </div>
             </div>
 
-            <div class="lg:col-span-6 reveal">
+            <div class="max-lg:order-2 max-lg:w-full lg:col-span-6 reveal">
                 <div class="hero-phones w-full max-w-[540px] mx-auto">
                     <div class="phone top" style="--x: 0%; --y: 6%; --w: 44"><img src="/img/hero-chords-en.webp" alt="Piano chord library in Pianoo: C, C minor and C diminished with their keys lit" data-i18n-attr="alt:alt.heroChords" width="600" height="1304" fetchpriority="high"></div>
                     <div class="phone top" style="--x: 28%; --y: 3%; --w: 44"><img src="/img/hero-progressions-en.webp" alt="Pop chord progressions in Pianoo with chords and Roman numerals" data-i18n-attr="alt:alt.heroProgressions" width="600" height="1304" fetchpriority="high"></div>
