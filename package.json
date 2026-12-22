@@ -7,9 +7,9 @@
     "dev": "python3 -m http.server 4323",
     "start": "npm run dev",
     "build:css": "tailwindcss -i tailwind.css -o site.css --minify",
-    "build:de": "node build-de.js",
+    "build:i18n": "node build-i18n.js",
     "build:reference": "node build-reference.js",
-    "build": "npm run build:reference && npm run build:css && npm run build:de"
+    "build": "npm run build:reference && npm run build:css && npm run build:i18n"
   },
   "devDependencies": {
     "tailwindcss": "^3.4.19"

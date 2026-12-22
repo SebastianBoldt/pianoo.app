@@ -4,7 +4,7 @@ const token = name => `rgb(var(--${name}) / <alpha-value>)`;
 
 module.exports = {
     // Every file that contains class names, including strings in the translations and scripts
-    content: ['./index.html', './terms.html', './accessibility.html', './de/accessibility.html', './i18n.js', './build-de.js', './build-reference.js'],
+    content: ['./index.html', './terms.html', './accessibility.html', './de/accessibility.html', './es/accessibility.html', './i18n.js', './build-i18n.js', './build-reference.js'],
     theme: {
         extend: {
             fontFamily: {
